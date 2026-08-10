@@ -124,20 +124,26 @@ closer to each other than random. Exploratory at n=200; treat as a hypothesis.
 0.9861 and dead fraction 0.12% — both gates comfortably passed. But EV had
 already saturated while feature *identity* had not:
 
-| budget | steps | EV | MMCS | matched cos | frac cos > 0.9 |
-|---|---|---|---|---|---|
-| 12 epochs | 1,164 | 0.9861 | 0.267 | 0.227 | 0.0019 |
-| 120 epochs | 11,640 | 0.9969 | **0.368** | **0.326** | 0.0019 |
+| budget | steps | EV | MMCS | matched cos | activation r | frac r > 0.5 |
+|---|---|---|---|---|---|---|
+| 12 epochs | 1,164 | 0.9861 | 0.267 | 0.226 | 0.097 | 0.102 |
+| 120 epochs | 11,640 | 0.9969 | **0.365** | **0.324** | **0.237** | **0.262** |
 
-Ten times the steps moves MMCS by +0.101, doubling the margin over the
-random-decoder floor (0.167). So **no single training budget gives "the"
-stability value — each is a lower bound**, and the table in the previous section
-should be read as the 12-epoch point, not as a converged result.
+Ten times the steps moves MMCS by +0.098, doubling the margin over the
+random-decoder floor (0.167), and *more than doubles* both mean activation
+correlation and the fraction of features with a functionally corresponding
+partner. So **no single training budget gives "the" stability value — each is a
+lower bound**, and the table in the previous section is the 12-epoch point, not
+a converged result.
 
-What does *not* change is the qualitative conclusion: 0.368 remains far from the
-PCA reference (2–6° subspace angles) and the probe-direction reference (cosine
-0.849), and `frac cos > 0.9` does not move at all — the strongly reproducible
-core does not grow with training, the typical feature merely aligns better.
+Note that `frac(cos > 0.9)` is unchanged (0.0019 → 0.0019) and is a misleading
+indicator here: it is so strict that almost nothing meets it at any budget. The
+functional measure (`frac r > 0.5`) shows the reproducible core growing from
+10.2% to 26.2%.
+
+What has *not* changed is the comparison: 0.365 MMCS and r = 0.237 are still far
+from the PCA reference (2–6° subspace angles) and the probe-direction reference
+(cosine 0.849) on identical activations.
 
 `scripts/convergence.py` traces the full curve (12 / 40 / 120 / 360 epochs).
 
