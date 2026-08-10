@@ -94,14 +94,23 @@ def fig4_cos_vs_corr(stage=3):
     d = _pair_npz(stage)
     cos = np.concatenate([x["matched_cos"] for x in d])
     r = np.concatenate([x["r_token"] for x in d])
-    fig, ax = plt.subplots(figsize=(5.2, 4.4))
+    from scipy.stats import pearsonr
+    fig, ax = plt.subplots(figsize=(5.4, 4.6))
     ax.scatter(cos, r, s=3, alpha=.16, color=C_SAE, edgecolors="none")
     ax.axhline(0.5, color=C_NULL, ls=":", lw=1)
-    ax.axvline(0.9, color=C_NULL, ls=":", lw=1)
-    hi_lo = float(((cos > 0.9) & (r < 0.5)).mean())
-    ax.text(.03, .97, f"high-cosine / low-correlation mass:\n{hi_lo*100:.1f}% of matched pairs",
+    ax.axvline(0.5, color=C_NULL, ls=":", lw=1)
+    core = float(((cos > 0.5) & (r > 0.5)).mean())
+    bulk = float(((cos < 0.4) & (r < 0.2)).mean())
+    hi_lo = float(((cos > 0.7) & (r < 0.5)).mean())
+    ax.text(.03, .97,
+            f"Pearson(cos, r) = {pearsonr(cos, r).statistic:.3f}\n"
+            f"reproducible core (cos>.5, r>.5): {core*100:.1f}%\n"
+            f"unstable bulk (cos<.4, r<.2): {bulk*100:.1f}%\n"
+            f"high-cos/low-r (cos>.7, r<.5): {hi_lo*100:.2f}%",
             transform=ax.transAxes, va="top", fontsize=8,
-            bbox=dict(fc="white", ec="0.7", alpha=.9))
+            bbox=dict(fc="white", ec="0.7", alpha=.92))
+    ax.text(.97, .03, "§8 expected mass here — it is empty",
+            transform=ax.transAxes, ha="right", fontsize=7.5, color=C_NULL)
     _style(ax, f"4. Matched-pair correlation vs cosine (stage {stage}, held-out)",
            "decoder cosine of matched pair", "activation Pearson r (token level)")
     fig.tight_layout()
