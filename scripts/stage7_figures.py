@@ -125,8 +125,10 @@ def fig5_jaccard(stages):
         n = [np.mean([p["null_jaccard"][str(k)] for p in res["pairs"]]) for k in KS]
         ax.plot(KS, m, marker=mk, color=C_SAE, label=f"SAE stage {st}")
         ax.plot(KS, n, marker=mk, color=C_NULL, ls="--", label=f"permuted null stage {st}")
-    ax.set_xscale("log")
-    _style(ax, "5. Top-k example overlap (record-deduplicated)",
+    ax.set_xticks(KS)
+    ax.set_xticklabels([str(k) for k in KS])
+    ax.set_xlim(min(KS) - 2, max(KS) + 3)
+    _style(ax, "5. Top-k example overlap (record-deduplicated, 108 held-out records)",
            "k (top activating records)", "Jaccard")
     ax.legend(fontsize=8, frameon=False)
     fig.tight_layout()
