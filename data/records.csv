@@ -1,0 +1,550 @@
+subject,record,dat,nsig,fs,nsamp,dur_s,reason,concept,has_summary,age,sex
+patient001,s0010_re,ptb-diagnostic-ecg-database-1.0.0/patient001/s0010_re.dat,15,1000,38400,38.4,Myocardial infarction,MI,1,81,female
+patient001,s0014lre,ptb-diagnostic-ecg-database-1.0.0/patient001/s0014lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,81,female
+patient001,s0016lre,ptb-diagnostic-ecg-database-1.0.0/patient001/s0016lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,81,female
+patient002,s0015lre,ptb-diagnostic-ecg-database-1.0.0/patient002/s0015lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,58,female
+patient003,s0017lre,ptb-diagnostic-ecg-database-1.0.0/patient003/s0017lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,63,male
+patient004,s0020are,ptb-diagnostic-ecg-database-1.0.0/patient004/s0020are.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,69,male
+patient004,s0020bre,ptb-diagnostic-ecg-database-1.0.0/patient004/s0020bre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,69,male
+patient005,s0021are,ptb-diagnostic-ecg-database-1.0.0/patient005/s0021are.dat,15,1000,115174,115.2,Myocardial infarction,MI,1,74,male
+patient005,s0021bre,ptb-diagnostic-ecg-database-1.0.0/patient005/s0021bre.dat,15,1000,115174,115.2,Myocardial infarction,MI,1,74,male
+patient005,s0025lre,ptb-diagnostic-ecg-database-1.0.0/patient005/s0025lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,74,male
+patient005,s0031lre,ptb-diagnostic-ecg-database-1.0.0/patient005/s0031lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,74,male
+patient005,s0101lre,ptb-diagnostic-ecg-database-1.0.0/patient005/s0101lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,74,male
+patient006,s0022lre,ptb-diagnostic-ecg-database-1.0.0/patient006/s0022lre.dat,15,1000,115174,115.2,Myocardial infarction,MI,1,62,female
+patient006,s0027lre,ptb-diagnostic-ecg-database-1.0.0/patient006/s0027lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,62,female
+patient006,s0064lre,ptb-diagnostic-ecg-database-1.0.0/patient006/s0064lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,62,female
+patient007,s0026lre,ptb-diagnostic-ecg-database-1.0.0/patient007/s0026lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,70,male
+patient007,s0029lre,ptb-diagnostic-ecg-database-1.0.0/patient007/s0029lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,70,male
+patient007,s0038lre,ptb-diagnostic-ecg-database-1.0.0/patient007/s0038lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,70,male
+patient007,s0078lre,ptb-diagnostic-ecg-database-1.0.0/patient007/s0078lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,70,male
+patient008,s0028lre,ptb-diagnostic-ecg-database-1.0.0/patient008/s0028lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,60,male
+patient008,s0037lre,ptb-diagnostic-ecg-database-1.0.0/patient008/s0037lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,60,male
+patient008,s0068lre,ptb-diagnostic-ecg-database-1.0.0/patient008/s0068lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,60,male
+patient009,s0035_re,ptb-diagnostic-ecg-database-1.0.0/patient009/s0035_re.dat,15,1000,32000,32.0,Myocardial infarction,MI,1,66,male
+patient010,s0036lre,ptb-diagnostic-ecg-database-1.0.0/patient010/s0036lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,46,male
+patient010,s0042lre,ptb-diagnostic-ecg-database-1.0.0/patient010/s0042lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,46,male
+patient010,s0061lre,ptb-diagnostic-ecg-database-1.0.0/patient010/s0061lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,46,male
+patient011,s0039lre,ptb-diagnostic-ecg-database-1.0.0/patient011/s0039lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,62,female
+patient011,s0044lre,ptb-diagnostic-ecg-database-1.0.0/patient011/s0044lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,62,female
+patient011,s0049lre,ptb-diagnostic-ecg-database-1.0.0/patient011/s0049lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,62,female
+patient011,s0067lre,ptb-diagnostic-ecg-database-1.0.0/patient011/s0067lre.dat,15,1000,32000,32.0,Myocardial infarction,MI,1,62,female
+patient012,s0043lre,ptb-diagnostic-ecg-database-1.0.0/patient012/s0043lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,67,male
+patient012,s0050lre,ptb-diagnostic-ecg-database-1.0.0/patient012/s0050lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,67,male
+patient013,s0045lre,ptb-diagnostic-ecg-database-1.0.0/patient013/s0045lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,71,female
+patient013,s0051lre,ptb-diagnostic-ecg-database-1.0.0/patient013/s0051lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,71,female
+patient013,s0072lre,ptb-diagnostic-ecg-database-1.0.0/patient013/s0072lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,71,female
+patient014,s0046lre,ptb-diagnostic-ecg-database-1.0.0/patient014/s0046lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,75,male
+patient014,s0056lre,ptb-diagnostic-ecg-database-1.0.0/patient014/s0056lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,75,male
+patient014,s0071lre,ptb-diagnostic-ecg-database-1.0.0/patient014/s0071lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,75,male
+patient015,s0047lre,ptb-diagnostic-ecg-database-1.0.0/patient015/s0047lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,68,female
+patient015,s0057lre,ptb-diagnostic-ecg-database-1.0.0/patient015/s0057lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,68,female
+patient015,s0152lre,ptb-diagnostic-ecg-database-1.0.0/patient015/s0152lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,68,female
+patient016,s0052lre,ptb-diagnostic-ecg-database-1.0.0/patient016/s0052lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,63,male
+patient016,s0060lre,ptb-diagnostic-ecg-database-1.0.0/patient016/s0060lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,63,male
+patient016,s0076lre,ptb-diagnostic-ecg-database-1.0.0/patient016/s0076lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,63,male
+patient017,s0053lre,ptb-diagnostic-ecg-database-1.0.0/patient017/s0053lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,60,male
+patient017,s0055lre,ptb-diagnostic-ecg-database-1.0.0/patient017/s0055lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,60,male
+patient017,s0063lre,ptb-diagnostic-ecg-database-1.0.0/patient017/s0063lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,60,male
+patient017,s0075lre,ptb-diagnostic-ecg-database-1.0.0/patient017/s0075lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,60,male
+patient018,s0054lre,ptb-diagnostic-ecg-database-1.0.0/patient018/s0054lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,male
+patient018,s0059lre,ptb-diagnostic-ecg-database-1.0.0/patient018/s0059lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,male
+patient018,s0082lre,ptb-diagnostic-ecg-database-1.0.0/patient018/s0082lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,male
+patient019,s0058lre,ptb-diagnostic-ecg-database-1.0.0/patient019/s0058lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,57,male
+patient019,s0070lre,ptb-diagnostic-ecg-database-1.0.0/patient019/s0070lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,57,male
+patient019,s0077lre,ptb-diagnostic-ecg-database-1.0.0/patient019/s0077lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,57,male
+patient020,s0062lre,ptb-diagnostic-ecg-database-1.0.0/patient020/s0062lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,54,female
+patient020,s0069lre,ptb-diagnostic-ecg-database-1.0.0/patient020/s0069lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,54,female
+patient020,s0079lre,ptb-diagnostic-ecg-database-1.0.0/patient020/s0079lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,54,female
+patient021,s0065lre,ptb-diagnostic-ecg-database-1.0.0/patient021/s0065lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,67,male
+patient021,s0073lre,ptb-diagnostic-ecg-database-1.0.0/patient021/s0073lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,67,male
+patient021,s0097lre,ptb-diagnostic-ecg-database-1.0.0/patient021/s0097lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,67,male
+patient022,s0066lre,ptb-diagnostic-ecg-database-1.0.0/patient022/s0066lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,43,male
+patient022,s0074lre,ptb-diagnostic-ecg-database-1.0.0/patient022/s0074lre.dat,15,1000,87910,87.9,Myocardial infarction,MI,1,43,male
+patient022,s0149lre,ptb-diagnostic-ecg-database-1.0.0/patient022/s0149lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,43,male
+patient023,s0080lre,ptb-diagnostic-ecg-database-1.0.0/patient023/s0080lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,69,male
+patient023,s0081lre,ptb-diagnostic-ecg-database-1.0.0/patient023/s0081lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,69,male
+patient023,s0085lre,ptb-diagnostic-ecg-database-1.0.0/patient023/s0085lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,69,male
+patient023,s0103lre,ptb-diagnostic-ecg-database-1.0.0/patient023/s0103lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,69,male
+patient024,s0083lre,ptb-diagnostic-ecg-database-1.0.0/patient024/s0083lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,male
+patient024,s0084lre,ptb-diagnostic-ecg-database-1.0.0/patient024/s0084lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,male
+patient024,s0086lre,ptb-diagnostic-ecg-database-1.0.0/patient024/s0086lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,male
+patient024,s0094lre,ptb-diagnostic-ecg-database-1.0.0/patient024/s0094lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,male
+patient025,s0087lre,ptb-diagnostic-ecg-database-1.0.0/patient025/s0087lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,76,male
+patient025,s0091lre,ptb-diagnostic-ecg-database-1.0.0/patient025/s0091lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,76,male
+patient025,s0150lre,ptb-diagnostic-ecg-database-1.0.0/patient025/s0150lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,76,male
+patient026,s0088lre,ptb-diagnostic-ecg-database-1.0.0/patient026/s0088lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,74,female
+patient026,s0095lre,ptb-diagnostic-ecg-database-1.0.0/patient026/s0095lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,74,female
+patient027,s0089lre,ptb-diagnostic-ecg-database-1.0.0/patient027/s0089lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,53,male
+patient027,s0096lre,ptb-diagnostic-ecg-database-1.0.0/patient027/s0096lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,53,male
+patient027,s0151lre,ptb-diagnostic-ecg-database-1.0.0/patient027/s0151lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,53,male
+patient028,s0090lre,ptb-diagnostic-ecg-database-1.0.0/patient028/s0090lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient028,s0093lre,ptb-diagnostic-ecg-database-1.0.0/patient028/s0093lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient028,s0108lre,ptb-diagnostic-ecg-database-1.0.0/patient028/s0108lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient029,s0092lre,ptb-diagnostic-ecg-database-1.0.0/patient029/s0092lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient029,s0098lre,ptb-diagnostic-ecg-database-1.0.0/patient029/s0098lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient029,s0122lre,ptb-diagnostic-ecg-database-1.0.0/patient029/s0122lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient030,s0099lre,ptb-diagnostic-ecg-database-1.0.0/patient030/s0099lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,63,male
+patient030,s0107lre,ptb-diagnostic-ecg-database-1.0.0/patient030/s0107lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,63,male
+patient030,s0117lre,ptb-diagnostic-ecg-database-1.0.0/patient030/s0117lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,63,male
+patient030,s0153lre,ptb-diagnostic-ecg-database-1.0.0/patient030/s0153lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,63,male
+patient031,s0100lre,ptb-diagnostic-ecg-database-1.0.0/patient031/s0100lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,65,male
+patient031,s0104lre,ptb-diagnostic-ecg-database-1.0.0/patient031/s0104lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,65,male
+patient031,s0114lre,ptb-diagnostic-ecg-database-1.0.0/patient031/s0114lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,65,male
+patient031,s0127lre,ptb-diagnostic-ecg-database-1.0.0/patient031/s0127lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,65,male
+patient032,s0102lre,ptb-diagnostic-ecg-database-1.0.0/patient032/s0102lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient032,s0106lre,ptb-diagnostic-ecg-database-1.0.0/patient032/s0106lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient032,s0115lre,ptb-diagnostic-ecg-database-1.0.0/patient032/s0115lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient032,s0165lre,ptb-diagnostic-ecg-database-1.0.0/patient032/s0165lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient033,s0105lre,ptb-diagnostic-ecg-database-1.0.0/patient033/s0105lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,60,male
+patient033,s0113lre,ptb-diagnostic-ecg-database-1.0.0/patient033/s0113lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,60,male
+patient033,s0121lre,ptb-diagnostic-ecg-database-1.0.0/patient033/s0121lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,60,male
+patient033,s0157lre,ptb-diagnostic-ecg-database-1.0.0/patient033/s0157lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,60,male
+patient034,s0109lre,ptb-diagnostic-ecg-database-1.0.0/patient034/s0109lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient034,s0118lre,ptb-diagnostic-ecg-database-1.0.0/patient034/s0118lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient034,s0123lre,ptb-diagnostic-ecg-database-1.0.0/patient034/s0123lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient034,s0158lre,ptb-diagnostic-ecg-database-1.0.0/patient034/s0158lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient035,s0110lre,ptb-diagnostic-ecg-database-1.0.0/patient035/s0110lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,40,male
+patient035,s0119lre,ptb-diagnostic-ecg-database-1.0.0/patient035/s0119lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,40,male
+patient035,s0124lre,ptb-diagnostic-ecg-database-1.0.0/patient035/s0124lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,40,male
+patient035,s0145lre,ptb-diagnostic-ecg-database-1.0.0/patient035/s0145lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,40,male
+patient036,s0111lre,ptb-diagnostic-ecg-database-1.0.0/patient036/s0111lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,75,male
+patient036,s0116lre,ptb-diagnostic-ecg-database-1.0.0/patient036/s0116lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,75,male
+patient036,s0126lre,ptb-diagnostic-ecg-database-1.0.0/patient036/s0126lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,75,male
+patient037,s0112lre,ptb-diagnostic-ecg-database-1.0.0/patient037/s0112lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,50,male
+patient037,s0120lre,ptb-diagnostic-ecg-database-1.0.0/patient037/s0120lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,50,male
+patient038,s0125lre,ptb-diagnostic-ecg-database-1.0.0/patient038/s0125lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,36,male
+patient038,s0128lre,ptb-diagnostic-ecg-database-1.0.0/patient038/s0128lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,36,male
+patient038,s0162lre,ptb-diagnostic-ecg-database-1.0.0/patient038/s0162lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,36,male
+patient039,s0129lre,ptb-diagnostic-ecg-database-1.0.0/patient039/s0129lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,61,male
+patient039,s0134lre,ptb-diagnostic-ecg-database-1.0.0/patient039/s0134lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,61,male
+patient039,s0164lre,ptb-diagnostic-ecg-database-1.0.0/patient039/s0164lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,61,male
+patient040,s0130lre,ptb-diagnostic-ecg-database-1.0.0/patient040/s0130lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,51,male
+patient040,s0131lre,ptb-diagnostic-ecg-database-1.0.0/patient040/s0131lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,51,male
+patient040,s0133lre,ptb-diagnostic-ecg-database-1.0.0/patient040/s0133lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,51,male
+patient040,s0219lre,ptb-diagnostic-ecg-database-1.0.0/patient040/s0219lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,51,male
+patient041,s0132lre,ptb-diagnostic-ecg-database-1.0.0/patient041/s0132lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,65,male
+patient041,s0136lre,ptb-diagnostic-ecg-database-1.0.0/patient041/s0136lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,65,male
+patient041,s0138lre,ptb-diagnostic-ecg-database-1.0.0/patient041/s0138lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,65,male
+patient041,s0276lre,ptb-diagnostic-ecg-database-1.0.0/patient041/s0276lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,65,male
+patient042,s0135lre,ptb-diagnostic-ecg-database-1.0.0/patient042/s0135lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient042,s0137lre,ptb-diagnostic-ecg-database-1.0.0/patient042/s0137lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient042,s0140lre,ptb-diagnostic-ecg-database-1.0.0/patient042/s0140lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient042,s0347lre,ptb-diagnostic-ecg-database-1.0.0/patient042/s0347lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,49,male
+patient043,s0141lre,ptb-diagnostic-ecg-database-1.0.0/patient043/s0141lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,female
+patient043,s0144lre,ptb-diagnostic-ecg-database-1.0.0/patient043/s0144lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,female
+patient043,s0278lre,ptb-diagnostic-ecg-database-1.0.0/patient043/s0278lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,female
+patient044,s0142lre,ptb-diagnostic-ecg-database-1.0.0/patient044/s0142lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,66,female
+patient044,s0143lre,ptb-diagnostic-ecg-database-1.0.0/patient044/s0143lre.dat,15,1000,96588,96.6,Myocardial infarction,MI,1,66,female
+patient044,s0146lre,ptb-diagnostic-ecg-database-1.0.0/patient044/s0146lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,66,female
+patient044,s0159lre,ptb-diagnostic-ecg-database-1.0.0/patient044/s0159lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,66,female
+patient045,s0147lre,ptb-diagnostic-ecg-database-1.0.0/patient045/s0147lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,44,male
+patient045,s0148lre,ptb-diagnostic-ecg-database-1.0.0/patient045/s0148lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,44,male
+patient045,s0155lre,ptb-diagnostic-ecg-database-1.0.0/patient045/s0155lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,44,male
+patient045,s0217lre,ptb-diagnostic-ecg-database-1.0.0/patient045/s0217lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,44,male
+patient046,s0156lre,ptb-diagnostic-ecg-database-1.0.0/patient046/s0156lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,64,female
+patient046,s0161lre,ptb-diagnostic-ecg-database-1.0.0/patient046/s0161lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,64,female
+patient046,s0168lre,ptb-diagnostic-ecg-database-1.0.0/patient046/s0168lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,64,female
+patient046,s0184lre,ptb-diagnostic-ecg-database-1.0.0/patient046/s0184lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,64,female
+patient047,s0160lre,ptb-diagnostic-ecg-database-1.0.0/patient047/s0160lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,86,male
+patient047,s0163lre,ptb-diagnostic-ecg-database-1.0.0/patient047/s0163lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,86,male
+patient047,s0167lre,ptb-diagnostic-ecg-database-1.0.0/patient047/s0167lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,86,male
+patient048,s0171lre,ptb-diagnostic-ecg-database-1.0.0/patient048/s0171lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,64,male
+patient048,s0172lre,ptb-diagnostic-ecg-database-1.0.0/patient048/s0172lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,64,male
+patient048,s0180lre,ptb-diagnostic-ecg-database-1.0.0/patient048/s0180lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,64,male
+patient048,s0277lre,ptb-diagnostic-ecg-database-1.0.0/patient048/s0277lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,64,male
+patient049,s0173lre,ptb-diagnostic-ecg-database-1.0.0/patient049/s0173lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,42,female
+patient049,s0178lre,ptb-diagnostic-ecg-database-1.0.0/patient049/s0178lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,42,female
+patient049,s0186lre,ptb-diagnostic-ecg-database-1.0.0/patient049/s0186lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,42,female
+patient049,s0314lre,ptb-diagnostic-ecg-database-1.0.0/patient049/s0314lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,42,female
+patient050,s0174lre,ptb-diagnostic-ecg-database-1.0.0/patient050/s0174lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,44,female
+patient050,s0177lre,ptb-diagnostic-ecg-database-1.0.0/patient050/s0177lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,44,female
+patient050,s0185lre,ptb-diagnostic-ecg-database-1.0.0/patient050/s0185lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,44,female
+patient050,s0215lre,ptb-diagnostic-ecg-database-1.0.0/patient050/s0215lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,44,female
+patient051,s0179lre,ptb-diagnostic-ecg-database-1.0.0/patient051/s0179lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,55,female
+patient051,s0181lre,ptb-diagnostic-ecg-database-1.0.0/patient051/s0181lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,55,female
+patient051,s0187lre,ptb-diagnostic-ecg-database-1.0.0/patient051/s0187lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,55,female
+patient051,s0213lre,ptb-diagnostic-ecg-database-1.0.0/patient051/s0213lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,55,female
+patient052,s0190lre,ptb-diagnostic-ecg-database-1.0.0/patient052/s0190lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,44,male
+patient053,s0191lre,ptb-diagnostic-ecg-database-1.0.0/patient053/s0191lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,66,male
+patient054,s0192lre,ptb-diagnostic-ecg-database-1.0.0/patient054/s0192lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,47,male
+patient054,s0195lre,ptb-diagnostic-ecg-database-1.0.0/patient054/s0195lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,47,male
+patient054,s0197lre,ptb-diagnostic-ecg-database-1.0.0/patient054/s0197lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,47,male
+patient054,s0218lre,ptb-diagnostic-ecg-database-1.0.0/patient054/s0218lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,47,male
+patient055,s0194lre,ptb-diagnostic-ecg-database-1.0.0/patient055/s0194lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,66,female
+patient056,s0196lre,ptb-diagnostic-ecg-database-1.0.0/patient056/s0196lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,48,female
+patient057,s0198lre,ptb-diagnostic-ecg-database-1.0.0/patient057/s0198lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,53,male
+patient058,s0216lre,ptb-diagnostic-ecg-database-1.0.0/patient058/s0216lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,female
+patient059,s0208lre,ptb-diagnostic-ecg-database-1.0.0/patient059/s0208lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,63,female
+patient060,s0209lre,ptb-diagnostic-ecg-database-1.0.0/patient060/s0209lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,54,male
+patient061,s0210lre,ptb-diagnostic-ecg-database-1.0.0/patient061/s0210lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,37,male
+patient062,s0212lre,ptb-diagnostic-ecg-database-1.0.0/patient062/s0212lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,68,female
+patient063,s0214lre,ptb-diagnostic-ecg-database-1.0.0/patient063/s0214lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,62,male
+patient064,s0220lre,ptb-diagnostic-ecg-database-1.0.0/patient064/s0220lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,72,male
+patient065,s0221lre,ptb-diagnostic-ecg-database-1.0.0/patient065/s0221lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,male
+patient065,s0226lre,ptb-diagnostic-ecg-database-1.0.0/patient065/s0226lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,male
+patient065,s0229lre,ptb-diagnostic-ecg-database-1.0.0/patient065/s0229lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,male
+patient065,s0282lre,ptb-diagnostic-ecg-database-1.0.0/patient065/s0282lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,male
+patient066,s0225lre,ptb-diagnostic-ecg-database-1.0.0/patient066/s0225lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,68,male
+patient066,s0231lre,ptb-diagnostic-ecg-database-1.0.0/patient066/s0231lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,68,male
+patient066,s0280lre,ptb-diagnostic-ecg-database-1.0.0/patient066/s0280lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,68,male
+patient067,s0227lre,ptb-diagnostic-ecg-database-1.0.0/patient067/s0227lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,59,male
+patient067,s0230lre,ptb-diagnostic-ecg-database-1.0.0/patient067/s0230lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,59,male
+patient067,s0283lre,ptb-diagnostic-ecg-database-1.0.0/patient067/s0283lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,59,male
+patient068,s0228lre,ptb-diagnostic-ecg-database-1.0.0/patient068/s0228lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,44,male
+patient069,s0232lre,ptb-diagnostic-ecg-database-1.0.0/patient069/s0232lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,62,male
+patient069,s0233lre,ptb-diagnostic-ecg-database-1.0.0/patient069/s0233lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,62,male
+patient069,s0234lre,ptb-diagnostic-ecg-database-1.0.0/patient069/s0234lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,62,male
+patient069,s0284lre,ptb-diagnostic-ecg-database-1.0.0/patient069/s0284lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,62,male
+patient070,s0235lre,ptb-diagnostic-ecg-database-1.0.0/patient070/s0235lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,male
+patient071,s0236lre,ptb-diagnostic-ecg-database-1.0.0/patient071/s0236lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,80,male
+patient072,s0237lre,ptb-diagnostic-ecg-database-1.0.0/patient072/s0237lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,40,male
+patient072,s0240lre,ptb-diagnostic-ecg-database-1.0.0/patient072/s0240lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,40,male
+patient072,s0244lre,ptb-diagnostic-ecg-database-1.0.0/patient072/s0244lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,40,male
+patient072,s0318lre,ptb-diagnostic-ecg-database-1.0.0/patient072/s0318lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,40,male
+patient073,s0238lre,ptb-diagnostic-ecg-database-1.0.0/patient073/s0238lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,63,male
+patient073,s0243lre,ptb-diagnostic-ecg-database-1.0.0/patient073/s0243lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,63,male
+patient073,s0249lre,ptb-diagnostic-ecg-database-1.0.0/patient073/s0249lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,63,male
+patient073,s0252lre,ptb-diagnostic-ecg-database-1.0.0/patient073/s0252lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,63,male
+patient074,s0239lre,ptb-diagnostic-ecg-database-1.0.0/patient074/s0239lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,80,female
+patient074,s0241lre,ptb-diagnostic-ecg-database-1.0.0/patient074/s0241lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,80,female
+patient074,s0245lre,ptb-diagnostic-ecg-database-1.0.0/patient074/s0245lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,80,female
+patient074,s0406lre,ptb-diagnostic-ecg-database-1.0.0/patient074/s0406lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,80,female
+patient075,s0242lre,ptb-diagnostic-ecg-database-1.0.0/patient075/s0242lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,50,male
+patient075,s0246lre,ptb-diagnostic-ecg-database-1.0.0/patient075/s0246lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,50,male
+patient075,s0248lre,ptb-diagnostic-ecg-database-1.0.0/patient075/s0248lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,50,male
+patient075,s0327lre,ptb-diagnostic-ecg-database-1.0.0/patient075/s0327lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,50,male
+patient076,s0247lre,ptb-diagnostic-ecg-database-1.0.0/patient076/s0247lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,43,male
+patient076,s0250lre,ptb-diagnostic-ecg-database-1.0.0/patient076/s0250lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,43,male
+patient076,s0253lre,ptb-diagnostic-ecg-database-1.0.0/patient076/s0253lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,43,male
+patient076,s0319lre,ptb-diagnostic-ecg-database-1.0.0/patient076/s0319lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,43,male
+patient077,s0251lre,ptb-diagnostic-ecg-database-1.0.0/patient077/s0251lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,65,male
+patient077,s0254lre,ptb-diagnostic-ecg-database-1.0.0/patient077/s0254lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,65,male
+patient077,s0258lre,ptb-diagnostic-ecg-database-1.0.0/patient077/s0258lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,65,male
+patient077,s0285lre,ptb-diagnostic-ecg-database-1.0.0/patient077/s0285lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,65,male
+patient078,s0255lre,ptb-diagnostic-ecg-database-1.0.0/patient078/s0255lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,68,male
+patient078,s0259lre,ptb-diagnostic-ecg-database-1.0.0/patient078/s0259lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,68,male
+patient078,s0262lre,ptb-diagnostic-ecg-database-1.0.0/patient078/s0262lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,68,male
+patient078,s0317lre,ptb-diagnostic-ecg-database-1.0.0/patient078/s0317lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,68,male
+patient079,s0256lre,ptb-diagnostic-ecg-database-1.0.0/patient079/s0256lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,75,male
+patient079,s0257lre,ptb-diagnostic-ecg-database-1.0.0/patient079/s0257lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,75,male
+patient079,s0263lre,ptb-diagnostic-ecg-database-1.0.0/patient079/s0263lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,75,male
+patient079,s0269lre,ptb-diagnostic-ecg-database-1.0.0/patient079/s0269lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,75,male
+patient080,s0260lre,ptb-diagnostic-ecg-database-1.0.0/patient080/s0260lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,48,male
+patient080,s0261lre,ptb-diagnostic-ecg-database-1.0.0/patient080/s0261lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,48,male
+patient080,s0265lre,ptb-diagnostic-ecg-database-1.0.0/patient080/s0265lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,48,male
+patient080,s0315lre,ptb-diagnostic-ecg-database-1.0.0/patient080/s0315lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,48,male
+patient081,s0264lre,ptb-diagnostic-ecg-database-1.0.0/patient081/s0264lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,53,male
+patient081,s0266lre,ptb-diagnostic-ecg-database-1.0.0/patient081/s0266lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,53,male
+patient081,s0270lre,ptb-diagnostic-ecg-database-1.0.0/patient081/s0270lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,53,male
+patient081,s0346lre,ptb-diagnostic-ecg-database-1.0.0/patient081/s0346lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,53,male
+patient082,s0267lre,ptb-diagnostic-ecg-database-1.0.0/patient082/s0267lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,65,male
+patient082,s0271lre,ptb-diagnostic-ecg-database-1.0.0/patient082/s0271lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,65,male
+patient082,s0279lre,ptb-diagnostic-ecg-database-1.0.0/patient082/s0279lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,65,male
+patient082,s0320lre,ptb-diagnostic-ecg-database-1.0.0/patient082/s0320lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,65,male
+patient083,s0268lre,ptb-diagnostic-ecg-database-1.0.0/patient083/s0268lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,45,male
+patient083,s0272lre,ptb-diagnostic-ecg-database-1.0.0/patient083/s0272lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,45,male
+patient083,s0286lre,ptb-diagnostic-ecg-database-1.0.0/patient083/s0286lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,45,male
+patient083,s0290lre,ptb-diagnostic-ecg-database-1.0.0/patient083/s0290lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,45,male
+patient084,s0281lre,ptb-diagnostic-ecg-database-1.0.0/patient084/s0281lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,55,male
+patient084,s0288lre,ptb-diagnostic-ecg-database-1.0.0/patient084/s0288lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,55,male
+patient084,s0289lre,ptb-diagnostic-ecg-database-1.0.0/patient084/s0289lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,55,male
+patient084,s0313lre,ptb-diagnostic-ecg-database-1.0.0/patient084/s0313lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,55,male
+patient085,s0296lre,ptb-diagnostic-ecg-database-1.0.0/patient085/s0296lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,56,female
+patient085,s0297lre,ptb-diagnostic-ecg-database-1.0.0/patient085/s0297lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,56,female
+patient085,s0298lre,ptb-diagnostic-ecg-database-1.0.0/patient085/s0298lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,56,female
+patient085,s0345lre,ptb-diagnostic-ecg-database-1.0.0/patient085/s0345lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,56,female
+patient086,s0316lre,ptb-diagnostic-ecg-database-1.0.0/patient086/s0316lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,66,female
+patient087,s0321lre,ptb-diagnostic-ecg-database-1.0.0/patient087/s0321lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,66,male
+patient087,s0326lre,ptb-diagnostic-ecg-database-1.0.0/patient087/s0326lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,66,male
+patient087,s0330lre,ptb-diagnostic-ecg-database-1.0.0/patient087/s0330lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,66,male
+patient088,s0339lre,ptb-diagnostic-ecg-database-1.0.0/patient088/s0339lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,54,male
+patient088,s0343lre,ptb-diagnostic-ecg-database-1.0.0/patient088/s0343lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,54,male
+patient088,s0352lre,ptb-diagnostic-ecg-database-1.0.0/patient088/s0352lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,54,male
+patient088,s0413lre,ptb-diagnostic-ecg-database-1.0.0/patient088/s0413lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,54,male
+patient089,s0344lre,ptb-diagnostic-ecg-database-1.0.0/patient089/s0344lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,80,female
+patient089,s0355lre,ptb-diagnostic-ecg-database-1.0.0/patient089/s0355lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,80,female
+patient089,s0359lre,ptb-diagnostic-ecg-database-1.0.0/patient089/s0359lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,80,female
+patient089,s0372lre,ptb-diagnostic-ecg-database-1.0.0/patient089/s0372lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,80,female
+patient090,s0348lre,ptb-diagnostic-ecg-database-1.0.0/patient090/s0348lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,51,male
+patient090,s0356lre,ptb-diagnostic-ecg-database-1.0.0/patient090/s0356lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,51,male
+patient090,s0360lre,ptb-diagnostic-ecg-database-1.0.0/patient090/s0360lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,51,male
+patient090,s0418lre,ptb-diagnostic-ecg-database-1.0.0/patient090/s0418lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,51,male
+patient091,s0353lre,ptb-diagnostic-ecg-database-1.0.0/patient091/s0353lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,78,female
+patient091,s0357lre,ptb-diagnostic-ecg-database-1.0.0/patient091/s0357lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,78,female
+patient091,s0361lre,ptb-diagnostic-ecg-database-1.0.0/patient091/s0361lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,78,female
+patient091,s0408lre,ptb-diagnostic-ecg-database-1.0.0/patient091/s0408lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,78,female
+patient092,s0354lre,ptb-diagnostic-ecg-database-1.0.0/patient092/s0354lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,44,female
+patient092,s0358lre,ptb-diagnostic-ecg-database-1.0.0/patient092/s0358lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,44,female
+patient092,s0362lre,ptb-diagnostic-ecg-database-1.0.0/patient092/s0362lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,44,female
+patient092,s0411lre,ptb-diagnostic-ecg-database-1.0.0/patient092/s0411lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,44,female
+patient093,s0367lre,ptb-diagnostic-ecg-database-1.0.0/patient093/s0367lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,48,male
+patient093,s0371lre,ptb-diagnostic-ecg-database-1.0.0/patient093/s0371lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,48,male
+patient093,s0375lre,ptb-diagnostic-ecg-database-1.0.0/patient093/s0375lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,48,male
+patient093,s0378lre,ptb-diagnostic-ecg-database-1.0.0/patient093/s0378lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,48,male
+patient093,s0396lre,ptb-diagnostic-ecg-database-1.0.0/patient093/s0396lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,48,male
+patient094,s0368lre,ptb-diagnostic-ecg-database-1.0.0/patient094/s0368lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,71,female
+patient094,s0370lre,ptb-diagnostic-ecg-database-1.0.0/patient094/s0370lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,71,female
+patient094,s0376lre,ptb-diagnostic-ecg-database-1.0.0/patient094/s0376lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,71,female
+patient094,s0412lre,ptb-diagnostic-ecg-database-1.0.0/patient094/s0412lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,71,female
+patient095,s0369lre,ptb-diagnostic-ecg-database-1.0.0/patient095/s0369lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,46,male
+patient095,s0373lre,ptb-diagnostic-ecg-database-1.0.0/patient095/s0373lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,46,male
+patient095,s0377lre,ptb-diagnostic-ecg-database-1.0.0/patient095/s0377lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,46,male
+patient095,s0417lre,ptb-diagnostic-ecg-database-1.0.0/patient095/s0417lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,46,male
+patient096,s0379lre,ptb-diagnostic-ecg-database-1.0.0/patient096/s0379lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,43,male
+patient096,s0381lre,ptb-diagnostic-ecg-database-1.0.0/patient096/s0381lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,43,male
+patient096,s0385lre,ptb-diagnostic-ecg-database-1.0.0/patient096/s0385lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,43,male
+patient096,s0395lre,ptb-diagnostic-ecg-database-1.0.0/patient096/s0395lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,43,male
+patient097,s0380lre,ptb-diagnostic-ecg-database-1.0.0/patient097/s0380lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,68,male
+patient097,s0382lre,ptb-diagnostic-ecg-database-1.0.0/patient097/s0382lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,68,male
+patient097,s0384lre,ptb-diagnostic-ecg-database-1.0.0/patient097/s0384lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,68,male
+patient097,s0394lre,ptb-diagnostic-ecg-database-1.0.0/patient097/s0394lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,68,male
+patient098,s0386lre,ptb-diagnostic-ecg-database-1.0.0/patient098/s0386lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,63,female
+patient098,s0389lre,ptb-diagnostic-ecg-database-1.0.0/patient098/s0389lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,63,female
+patient098,s0398lre,ptb-diagnostic-ecg-database-1.0.0/patient098/s0398lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,63,female
+patient098,s0409lre,ptb-diagnostic-ecg-database-1.0.0/patient098/s0409lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,63,female
+patient099,s0387lre,ptb-diagnostic-ecg-database-1.0.0/patient099/s0387lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,male
+patient099,s0388lre,ptb-diagnostic-ecg-database-1.0.0/patient099/s0388lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,male
+patient099,s0397lre,ptb-diagnostic-ecg-database-1.0.0/patient099/s0397lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,male
+patient099,s0419lre,ptb-diagnostic-ecg-database-1.0.0/patient099/s0419lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,male
+patient100,s0399lre,ptb-diagnostic-ecg-database-1.0.0/patient100/s0399lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,72,female
+patient100,s0401lre,ptb-diagnostic-ecg-database-1.0.0/patient100/s0401lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,72,female
+patient100,s0407lre,ptb-diagnostic-ecg-database-1.0.0/patient100/s0407lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,72,female
+patient101,s0400lre,ptb-diagnostic-ecg-database-1.0.0/patient101/s0400lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,57,male
+patient101,s0410lre,ptb-diagnostic-ecg-database-1.0.0/patient101/s0410lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,57,male
+patient101,s0414lre,ptb-diagnostic-ecg-database-1.0.0/patient101/s0414lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,57,male
+patient102,s0416lre,ptb-diagnostic-ecg-database-1.0.0/patient102/s0416lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,72,female
+patient103,s0332lre,ptb-diagnostic-ecg-database-1.0.0/patient103/s0332lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,52,male
+patient104,s0306lre,ptb-diagnostic-ecg-database-1.0.0/patient104/s0306lre.dat,15,1000,115200,115.2,Healthy control,HC,1,58,male
+patient105,s0303lre,ptb-diagnostic-ecg-database-1.0.0/patient105/s0303lre.dat,15,1000,115200,115.2,Healthy control,HC,1,32,female
+patient106,s0030_re,ptb-diagnostic-ecg-database-1.0.0/patient106/s0030_re.dat,15,1000,32000,32.0,Valvular heart disease,,1,46,male
+patient107,s0199_re,ptb-diagnostic-ecg-database-1.0.0/patient107/s0199_re.dat,15,1000,38400,38.4,Valvular heart disease,,1,41,female
+patient108,s0013_re,ptb-diagnostic-ecg-database-1.0.0/patient108/s0013_re.dat,15,1000,38400,38.4,Myocardial infarction,MI,1,77,male
+patient109,s0349lre,ptb-diagnostic-ecg-database-1.0.0/patient109/s0349lre.dat,15,1000,115200,115.2,Dysrhythmia,,1,17,male
+patient110,s0003_re,ptb-diagnostic-ecg-database-1.0.0/patient110/s0003_re.dat,15,1000,38400,38.4,Valvular heart disease,,1,,
+patient111,s0203_re,ptb-diagnostic-ecg-database-1.0.0/patient111/s0203_re.dat,15,1000,38400,38.4,Myocardial infarction,MI,1,75,male
+patient112,s0169_re,ptb-diagnostic-ecg-database-1.0.0/patient112/s0169_re.dat,15,1000,38400,38.4,Dysrhythmia,,1,59,male
+patient113,s0018cre,ptb-diagnostic-ecg-database-1.0.0/patient113/s0018cre.dat,15,1000,38400,38.4,Dysrhythmia,,1,65,female
+patient113,s0018lre,ptb-diagnostic-ecg-database-1.0.0/patient113/s0018lre.dat,15,1000,76800,76.8,Dysrhythmia,,1,65,female
+patient114,s0012_re,ptb-diagnostic-ecg-database-1.0.0/patient114/s0012_re.dat,15,1000,38400,38.4,Valvular heart disease,,1,68,female
+patient115,s0023_re,ptb-diagnostic-ecg-database-1.0.0/patient115/s0023_re.dat,15,1000,38400,38.4,Heart failure (NYHA 2),,1,74,female
+patient116,s0302lre,ptb-diagnostic-ecg-database-1.0.0/patient116/s0302lre.dat,15,1000,115200,115.2,Healthy control,HC,1,54,male
+patient117,s0291lre,ptb-diagnostic-ecg-database-1.0.0/patient117/s0291lre.dat,15,1000,115200,115.2,Healthy control,HC,1,37,male
+patient117,s0292lre,ptb-diagnostic-ecg-database-1.0.0/patient117/s0292lre.dat,15,1000,115200,115.2,Healthy control,HC,1,37,male
+patient118,s0183_re,ptb-diagnostic-ecg-database-1.0.0/patient118/s0183_re.dat,15,1000,38400,38.4,Heart failure (NYHA 3),,1,70,male
+patient119,s0001_re,ptb-diagnostic-ecg-database-1.0.0/patient119/s0001_re.dat,15,1000,38400,38.4,n/a,,0,83,
+patient120,s0331lre,ptb-diagnostic-ecg-database-1.0.0/patient120/s0331lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,72,male
+patient121,s0311lre,ptb-diagnostic-ecg-database-1.0.0/patient121/s0311lre.dat,15,1000,115200,115.2,Healthy control,HC,1,69,female
+patient122,s0312lre,ptb-diagnostic-ecg-database-1.0.0/patient122/s0312lre.dat,15,1000,115200,115.2,Healthy control,HC,1,68,male
+patient123,s0224_re,ptb-diagnostic-ecg-database-1.0.0/patient123/s0224_re.dat,15,1000,38400,38.4,Heart failure (NYHA 4),,1,61,female
+patient125,s0006_re,ptb-diagnostic-ecg-database-1.0.0/patient125/s0006_re.dat,15,1000,38400,38.4,n/a,,0,,
+patient126,s0154_re,ptb-diagnostic-ecg-database-1.0.0/patient126/s0154_re.dat,15,1000,38400,38.4,Palpitation,,1,62,male
+patient127,s0342lre,ptb-diagnostic-ecg-database-1.0.0/patient127/s0342lre.dat,15,1000,115200,115.2,Cardiomyopathy,,1,32,female
+patient127,s0383lre,ptb-diagnostic-ecg-database-1.0.0/patient127/s0383lre.dat,15,1000,115200,115.2,Cardiomyopathy,,1,32,female
+patient128,s0182_re,ptb-diagnostic-ecg-database-1.0.0/patient128/s0182_re.dat,15,1000,38400,38.4,Myocardial infarction,MI,1,63,male
+patient129,s0189_re,ptb-diagnostic-ecg-database-1.0.0/patient129/s0189_re.dat,15,1000,38400,38.4,Cardiomyopathy,,1,53,male
+patient130,s0166_re,ptb-diagnostic-ecg-database-1.0.0/patient130/s0166_re.dat,15,1000,38400,38.4,Stable angina,,1,75,male
+patient131,s0273lre,ptb-diagnostic-ecg-database-1.0.0/patient131/s0273lre.dat,15,1000,115200,115.2,Healthy control,HC,1,26,male
+patient133,s0393lre,ptb-diagnostic-ecg-database-1.0.0/patient133/s0393lre.dat,15,1000,115200,115.2,Dysrhythmia,,1,31,male
+patient135,s0334lre,ptb-diagnostic-ecg-database-1.0.0/patient135/s0334lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,54,female
+patient136,s0205_re,ptb-diagnostic-ecg-database-1.0.0/patient136/s0205_re.dat,15,1000,38400,38.4,n/a,,0,51,male
+patient137,s0392lre,ptb-diagnostic-ecg-database-1.0.0/patient137/s0392lre.dat,15,1000,115200,115.2,Cardiomyopathy,,1,52,male
+patient138,s0005_re,ptb-diagnostic-ecg-database-1.0.0/patient138/s0005_re.dat,15,1000,38400,38.4,Myocardial infarction,MI,1,84,male
+patient139,s0223_re,ptb-diagnostic-ecg-database-1.0.0/patient139/s0223_re.dat,15,1000,38400,38.4,Myocardial infarction,MI,1,85,female
+patient140,s0019_re,ptb-diagnostic-ecg-database-1.0.0/patient140/s0019_re.dat,15,1000,38400,38.4,Myocardial infarction,MI,1,75,female
+patient141,s0307lre,ptb-diagnostic-ecg-database-1.0.0/patient141/s0307lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,46,male
+patient142,s0351lre,ptb-diagnostic-ecg-database-1.0.0/patient142/s0351lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,54,male
+patient143,s0333lre,ptb-diagnostic-ecg-database-1.0.0/patient143/s0333lre.dat,15,1000,115200,115.2,n/a,,0,67,male
+patient144,s0341lre,ptb-diagnostic-ecg-database-1.0.0/patient144/s0341lre.dat,15,1000,115200,115.2,n/a,,0,57,female
+patient145,s0201_re,ptb-diagnostic-ecg-database-1.0.0/patient145/s0201_re.dat,15,1000,38400,38.4,Myocardial infarction,MI,1,63,male
+patient146,s0007_re,ptb-diagnostic-ecg-database-1.0.0/patient146/s0007_re.dat,15,1000,38400,38.4,n/a,,0,20,
+patient147,s0211_re,ptb-diagnostic-ecg-database-1.0.0/patient147/s0211_re.dat,15,1000,38400,38.4,Dysrhythmia,,1,81,male
+patient148,s0335lre,ptb-diagnostic-ecg-database-1.0.0/patient148/s0335lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,58,male
+patient149,s0202are,ptb-diagnostic-ecg-database-1.0.0/patient149/s0202are.dat,15,1000,38400,38.4,Myocardial infarction,MI,1,53,male
+patient149,s0202bre,ptb-diagnostic-ecg-database-1.0.0/patient149/s0202bre.dat,15,1000,38400,38.4,Myocardial infarction,MI,1,53,male
+patient150,s0287lre,ptb-diagnostic-ecg-database-1.0.0/patient150/s0287lre.dat,15,1000,115200,115.2,Healthy control,HC,1,36,male
+patient151,s0206_re,ptb-diagnostic-ecg-database-1.0.0/patient151/s0206_re.dat,15,1000,38400,38.4,Dysrhythmia,,1,66,female
+patient152,s0004_re,ptb-diagnostic-ecg-database-1.0.0/patient152/s0004_re.dat,15,1000,38400,38.4,Myocardial infarction,MI,1,79,female
+patient153,s0391lre,ptb-diagnostic-ecg-database-1.0.0/patient153/s0391lre.dat,15,1000,115200,115.2,Dysrhythmia,,1,52,male
+patient154,s0170_re,ptb-diagnostic-ecg-database-1.0.0/patient154/s0170_re.dat,15,1000,38400,38.4,n/a,,0,,
+patient155,s0301lre,ptb-diagnostic-ecg-database-1.0.0/patient155/s0301lre.dat,15,1000,115200,115.2,Healthy control,HC,1,37,male
+patient156,s0299lre,ptb-diagnostic-ecg-database-1.0.0/patient156/s0299lre.dat,15,1000,115200,115.2,Healthy control,HC,1,17,male
+patient157,s0338lre,ptb-diagnostic-ecg-database-1.0.0/patient157/s0338lre.dat,15,1000,115200,115.2,Dysrhythmia,,1,87,male
+patient158,s0294lre,ptb-diagnostic-ecg-database-1.0.0/patient158/s0294lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,64,male
+patient158,s0295lre,ptb-diagnostic-ecg-database-1.0.0/patient158/s0295lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,64,male
+patient159,s0390lre,ptb-diagnostic-ecg-database-1.0.0/patient159/s0390lre.dat,15,1000,115200,115.2,Hypertrophy,,1,73,male
+patient160,s0222_re,ptb-diagnostic-ecg-database-1.0.0/patient160/s0222_re.dat,15,1000,38400,38.4,Myocardial infarction,MI,1,55,male
+patient162,s0193_re,ptb-diagnostic-ecg-database-1.0.0/patient162/s0193_re.dat,15,1000,38400,38.4,n/a,,0,,
+patient163,s0034_re,ptb-diagnostic-ecg-database-1.0.0/patient163/s0034_re.dat,15,1000,38400,38.4,Myocardial infarction,MI,1,68,female
+patient164,s0024are,ptb-diagnostic-ecg-database-1.0.0/patient164/s0024are.dat,15,1000,38400,38.4,n/a,,0,87,female
+patient164,s0024bre,ptb-diagnostic-ecg-database-1.0.0/patient164/s0024bre.dat,15,1000,38400,38.4,n/a,,0,87,female
+patient165,s0322lre,ptb-diagnostic-ecg-database-1.0.0/patient165/s0322lre.dat,15,1000,115200,115.2,Healthy control,HC,1,26,male
+patient165,s0323lre,ptb-diagnostic-ecg-database-1.0.0/patient165/s0323lre.dat,15,1000,115200,115.2,Healthy control,HC,1,26,male
+patient166,s0275lre,ptb-diagnostic-ecg-database-1.0.0/patient166/s0275lre.dat,15,1000,115200,115.2,Healthy control,HC,1,,male
+patient167,s0200_re,ptb-diagnostic-ecg-database-1.0.0/patient167/s0200_re.dat,15,1000,38400,38.4,Cardiomyopathy,,1,80,female
+patient168,s0032_re,ptb-diagnostic-ecg-database-1.0.0/patient168/s0032_re.dat,15,1000,38400,38.4,Dysrhythmia,,1,75,female
+patient168,s0033_re,ptb-diagnostic-ecg-database-1.0.0/patient168/s0033_re.dat,15,1000,38400,38.4,Dysrhythmia,,1,75,female
+patient169,s0328lre,ptb-diagnostic-ecg-database-1.0.0/patient169/s0328lre.dat,15,1000,115200,115.2,Healthy control,HC,1,54,female
+patient169,s0329lre,ptb-diagnostic-ecg-database-1.0.0/patient169/s0329lre.dat,15,1000,115200,115.2,Healthy control,HC,1,54,female
+patient170,s0274lre,ptb-diagnostic-ecg-database-1.0.0/patient170/s0274lre.dat,15,1000,115200,115.2,Healthy control,HC,1,,male
+patient171,s0364lre,ptb-diagnostic-ecg-database-1.0.0/patient171/s0364lre.dat,15,1000,115200,115.2,Bundle branch block,,1,64,female
+patient172,s0304lre,ptb-diagnostic-ecg-database-1.0.0/patient172/s0304lre.dat,15,1000,115200,115.2,Healthy control,HC,1,50,male
+patient173,s0305lre,ptb-diagnostic-ecg-database-1.0.0/patient173/s0305lre.dat,15,1000,115200,115.2,Healthy control,HC,1,57,female
+patient174,s0300lre,ptb-diagnostic-ecg-database-1.0.0/patient174/s0300lre.dat,15,1000,115200,115.2,Healthy control,HC,1,26,male
+patient174,s0324lre,ptb-diagnostic-ecg-database-1.0.0/patient174/s0324lre.dat,15,1000,115200,115.2,Healthy control,HC,1,26,male
+patient174,s0325lre,ptb-diagnostic-ecg-database-1.0.0/patient174/s0325lre.dat,15,1000,115200,115.2,Healthy control,HC,1,26,male
+patient175,s0009_re,ptb-diagnostic-ecg-database-1.0.0/patient175/s0009_re.dat,15,1000,38400,38.4,Bundle branch block,,1,57,female
+patient176,s0188_re,ptb-diagnostic-ecg-database-1.0.0/patient176/s0188_re.dat,15,1000,38400,38.4,n/a,,0,79,female
+patient177,s0366lre,ptb-diagnostic-ecg-database-1.0.0/patient177/s0366lre.dat,15,1000,115200,115.2,Dysrhythmia,,1,35,female
+patient178,s0011_re,ptb-diagnostic-ecg-database-1.0.0/patient178/s0011_re.dat,15,1000,38400,38.4,n/a,,0,85,female
+patient179,s0176_re,ptb-diagnostic-ecg-database-1.0.0/patient179/s0176_re.dat,15,1000,38400,38.4,n/a,,0,77,female
+patient180,s0374lre,ptb-diagnostic-ecg-database-1.0.0/patient180/s0374lre.dat,15,1000,115200,115.2,Healthy control,HC,1,37,male
+patient180,s0475_re,ptb-diagnostic-ecg-database-1.0.0/patient180/s0475_re.dat,15,1000,120012,120.0,Healthy control,HC,1,37,male
+patient180,s0476_re,ptb-diagnostic-ecg-database-1.0.0/patient180/s0476_re.dat,15,1000,120012,120.0,Healthy control,HC,1,37,male
+patient180,s0477_re,ptb-diagnostic-ecg-database-1.0.0/patient180/s0477_re.dat,15,1000,120012,120.0,Healthy control,HC,1,37,male
+patient180,s0490_re,ptb-diagnostic-ecg-database-1.0.0/patient180/s0490_re.dat,15,1000,120012,120.0,Healthy control,HC,1,37,male
+patient180,s0545_re,ptb-diagnostic-ecg-database-1.0.0/patient180/s0545_re.dat,15,1000,120012,120.0,Healthy control,HC,1,37,male
+patient180,s0561_re,ptb-diagnostic-ecg-database-1.0.0/patient180/s0561_re.dat,15,1000,120012,120.0,Healthy control,HC,1,37,male
+patient181,s0204are,ptb-diagnostic-ecg-database-1.0.0/patient181/s0204are.dat,15,1000,38400,38.4,n/a,,0,,
+patient181,s0204bre,ptb-diagnostic-ecg-database-1.0.0/patient181/s0204bre.dat,15,1000,38400,38.4,n/a,,0,,
+patient182,s0308lre,ptb-diagnostic-ecg-database-1.0.0/patient182/s0308lre.dat,15,1000,115200,115.2,Healthy control,HC,1,29,male
+patient183,s0175_re,ptb-diagnostic-ecg-database-1.0.0/patient183/s0175_re.dat,15,1000,38400,38.4,Myocardial infarction,MI,1,57,female
+patient184,s0363lre,ptb-diagnostic-ecg-database-1.0.0/patient184/s0363lre.dat,15,1000,115200,115.2,Healthy control,HC,1,81,female
+patient185,s0336lre,ptb-diagnostic-ecg-database-1.0.0/patient185/s0336lre.dat,15,1000,115200,115.2,Healthy control,HC,1,22,female
+patient186,s0293lre,ptb-diagnostic-ecg-database-1.0.0/patient186/s0293lre.dat,15,1000,115200,115.2,n/a,,0,45,male
+patient187,s0207_re,ptb-diagnostic-ecg-database-1.0.0/patient187/s0207_re.dat,15,1000,38400,38.4,Dysrhythmia,,1,62,male
+patient188,s0365lre,ptb-diagnostic-ecg-database-1.0.0/patient188/s0365lre.dat,15,1000,115200,115.2,Valvular heart disease,,1,51,male
+patient189,s0309lre,ptb-diagnostic-ecg-database-1.0.0/patient189/s0309lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,61,male
+patient190,s0040_re,ptb-diagnostic-ecg-database-1.0.0/patient190/s0040_re.dat,15,1000,38400,38.4,n/a,,0,,
+patient190,s0041_re,ptb-diagnostic-ecg-database-1.0.0/patient190/s0041_re.dat,15,1000,38400,38.4,n/a,,0,,
+patient191,s0340lre,ptb-diagnostic-ecg-database-1.0.0/patient191/s0340lre.dat,15,1000,115200,115.2,Stable angina,,1,60,male
+patient192,s0048_re,ptb-diagnostic-ecg-database-1.0.0/patient192/s0048_re.dat,15,1000,38400,38.4,n/a,,0,63,female
+patient193,s0008_re,ptb-diagnostic-ecg-database-1.0.0/patient193/s0008_re.dat,15,1000,38400,38.4,Myocardial infarction,MI,1,59,female
+patient194,s0310lre,ptb-diagnostic-ecg-database-1.0.0/patient194/s0310lre.dat,15,1000,115200,115.2,n/a,,0,67,male
+patient195,s0337lre,ptb-diagnostic-ecg-database-1.0.0/patient195/s0337lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,71,female
+patient196,s0002_re,ptb-diagnostic-ecg-database-1.0.0/patient196/s0002_re.dat,15,1000,38400,38.4,Unstable angina,,1,84,female
+patient197,s0350lre,ptb-diagnostic-ecg-database-1.0.0/patient197/s0350lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,51,male
+patient197,s0403lre,ptb-diagnostic-ecg-database-1.0.0/patient197/s0403lre.dat,15,1000,115200,115.2,Myocardial infarction,MI,1,51,male
+patient198,s0402lre,ptb-diagnostic-ecg-database-1.0.0/patient198/s0402lre.dat,15,1000,115200,115.2,Healthy control,HC,1,,female
+patient198,s0415lre,ptb-diagnostic-ecg-database-1.0.0/patient198/s0415lre.dat,15,1000,115200,115.2,Healthy control,HC,1,,female
+patient199,s0404lre,ptb-diagnostic-ecg-database-1.0.0/patient199/s0404lre.dat,15,1000,115200,115.2,Bundle branch block,,1,,male
+patient200,s0405lre,ptb-diagnostic-ecg-database-1.0.0/patient200/s0405lre.dat,15,1000,115200,115.2,n/a,,0,,male
+patient201,s0420_re,ptb-diagnostic-ecg-database-1.0.0/patient201/s0420_re.dat,15,1000,120012,120.0,Cardiomyopathy,,1,39,male
+patient201,s0423_re,ptb-diagnostic-ecg-database-1.0.0/patient201/s0423_re.dat,15,1000,120012,120.0,Cardiomyopathy,,1,39,male
+patient202,s0421_re,ptb-diagnostic-ecg-database-1.0.0/patient202/s0421_re.dat,15,1000,120012,120.0,Bundle branch block,,1,29,male
+patient202,s0422_re,ptb-diagnostic-ecg-database-1.0.0/patient202/s0422_re.dat,15,1000,120012,120.0,Bundle branch block,,1,29,male
+patient203,s0424_re,ptb-diagnostic-ecg-database-1.0.0/patient203/s0424_re.dat,15,1000,120012,120.0,Bundle branch block,,1,32,male
+patient204,s0425_re,ptb-diagnostic-ecg-database-1.0.0/patient204/s0425_re.dat,15,1000,120012,120.0,Bundle branch block,,1,67,male
+patient205,s0426_re,ptb-diagnostic-ecg-database-1.0.0/patient205/s0426_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,63,male
+patient206,s0427_re,ptb-diagnostic-ecg-database-1.0.0/patient206/s0427_re.dat,15,1000,120012,120.0,Bundle branch block,,1,32,male
+patient207,s0428_re,ptb-diagnostic-ecg-database-1.0.0/patient207/s0428_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,46,male
+patient208,s0429_re,ptb-diagnostic-ecg-database-1.0.0/patient208/s0429_re.dat,15,1000,91987,92.0,Bundle branch block,,1,46,male
+patient208,s0430_re,ptb-diagnostic-ecg-database-1.0.0/patient208/s0430_re.dat,15,1000,120012,120.0,Bundle branch block,,1,46,male
+patient209,s0431_re,ptb-diagnostic-ecg-database-1.0.0/patient209/s0431_re.dat,15,1000,120012,120.0,Bundle branch block,,1,51,male
+patient210,s0432_re,ptb-diagnostic-ecg-database-1.0.0/patient210/s0432_re.dat,15,1000,120012,120.0,Hypertrophy,,1,56,male
+patient211,s0433_re,ptb-diagnostic-ecg-database-1.0.0/patient211/s0433_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,68,male
+patient212,s0434_re,ptb-diagnostic-ecg-database-1.0.0/patient212/s0434_re.dat,15,1000,120012,120.0,Hypertrophy,,1,66,male
+patient213,s0435_re,ptb-diagnostic-ecg-database-1.0.0/patient213/s0435_re.dat,15,1000,120012,120.0,Bundle branch block,,1,58,male
+patient214,s0436_re,ptb-diagnostic-ecg-database-1.0.0/patient214/s0436_re.dat,15,1000,120012,120.0,Healthy control,HC,1,35,male
+patient215,s0437_re,ptb-diagnostic-ecg-database-1.0.0/patient215/s0437_re.dat,15,1000,120012,120.0,Cardiomyopathy,,1,82,male
+patient216,s0438_re,ptb-diagnostic-ecg-database-1.0.0/patient216/s0438_re.dat,15,1000,120012,120.0,Hypertrophy,,1,73,female
+patient217,s0439_re,ptb-diagnostic-ecg-database-1.0.0/patient217/s0439_re.dat,15,1000,120012,120.0,Bundle branch block,,1,62,female
+patient218,s0440_re,ptb-diagnostic-ecg-database-1.0.0/patient218/s0440_re.dat,15,1000,120012,120.0,Dysrhythmia,,1,70,male
+patient219,s0441_re,ptb-diagnostic-ecg-database-1.0.0/patient219/s0441_re.dat,15,1000,120012,120.0,Bundle branch block,,1,66,male
+patient220,s0442_re,ptb-diagnostic-ecg-database-1.0.0/patient220/s0442_re.dat,15,1000,120012,120.0,Bundle branch block,,1,76,male
+patient221,s0443_re,ptb-diagnostic-ecg-database-1.0.0/patient221/s0443_re.dat,15,1000,120012,120.0,Hypertrophy,,1,63,male
+patient222,s0444_re,ptb-diagnostic-ecg-database-1.0.0/patient222/s0444_re.dat,15,1000,120012,120.0,Cardiomyopathy,,1,60,female
+patient223,s0445_re,ptb-diagnostic-ecg-database-1.0.0/patient223/s0445_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,56,male
+patient223,s0446_re,ptb-diagnostic-ecg-database-1.0.0/patient223/s0446_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,56,male
+patient224,s0447_re,ptb-diagnostic-ecg-database-1.0.0/patient224/s0447_re.dat,15,1000,120012,120.0,Valvular heart disease,,1,38,female
+patient225,s0448_re,ptb-diagnostic-ecg-database-1.0.0/patient225/s0448_re.dat,15,1000,120012,120.0,Bundle branch block,,1,56,female
+patient226,s0449_re,ptb-diagnostic-ecg-database-1.0.0/patient226/s0449_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,62,male
+patient227,s0450_re,ptb-diagnostic-ecg-database-1.0.0/patient227/s0450_re.dat,15,1000,120012,120.0,Hypertrophy,,1,52,male
+patient228,s0451_re,ptb-diagnostic-ecg-database-1.0.0/patient228/s0451_re.dat,15,1000,120012,120.0,Bundle branch block,,1,73,male
+patient229,s0452_re,ptb-diagnostic-ecg-database-1.0.0/patient229/s0452_re.dat,15,1000,120012,120.0,Healthy control,HC,1,55,male
+patient229,s0453_re,ptb-diagnostic-ecg-database-1.0.0/patient229/s0453_re.dat,15,1000,120012,120.0,Healthy control,HC,1,55,male
+patient230,s0454_re,ptb-diagnostic-ecg-database-1.0.0/patient230/s0454_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,68,male
+patient231,s0455_re,ptb-diagnostic-ecg-database-1.0.0/patient231/s0455_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,57,male
+patient232,s0456_re,ptb-diagnostic-ecg-database-1.0.0/patient232/s0456_re.dat,15,1000,120012,120.0,Cardiomyopathy,,1,70,female
+patient233,s0457_re,ptb-diagnostic-ecg-database-1.0.0/patient233/s0457_re.dat,15,1000,120012,120.0,Healthy control,HC,1,24,male
+patient233,s0458_re,ptb-diagnostic-ecg-database-1.0.0/patient233/s0458_re.dat,15,1000,120012,120.0,Healthy control,HC,1,24,male
+patient233,s0459_re,ptb-diagnostic-ecg-database-1.0.0/patient233/s0459_re.dat,15,1000,120012,120.0,Healthy control,HC,1,24,male
+patient233,s0482_re,ptb-diagnostic-ecg-database-1.0.0/patient233/s0482_re.dat,15,1000,120012,120.0,Healthy control,HC,1,24,male
+patient233,s0483_re,ptb-diagnostic-ecg-database-1.0.0/patient233/s0483_re.dat,15,1000,120012,120.0,Healthy control,HC,1,24,male
+patient234,s0460_re,ptb-diagnostic-ecg-database-1.0.0/patient234/s0460_re.dat,15,1000,120012,120.0,Healthy control,HC,1,34,male
+patient235,s0461_re,ptb-diagnostic-ecg-database-1.0.0/patient235/s0461_re.dat,15,1000,120012,120.0,Healthy control,HC,1,30,male
+patient236,s0462_re,ptb-diagnostic-ecg-database-1.0.0/patient236/s0462_re.dat,15,1000,118184,118.2,Healthy control,HC,1,25,female
+patient236,s0463_re,ptb-diagnostic-ecg-database-1.0.0/patient236/s0463_re.dat,15,1000,120012,120.0,Healthy control,HC,1,25,female
+patient236,s0464_re,ptb-diagnostic-ecg-database-1.0.0/patient236/s0464_re.dat,15,1000,120012,120.0,Healthy control,HC,1,25,female
+patient237,s0465_re,ptb-diagnostic-ecg-database-1.0.0/patient237/s0465_re.dat,15,1000,120012,120.0,Healthy control,HC,1,47,male
+patient238,s0466_re,ptb-diagnostic-ecg-database-1.0.0/patient238/s0466_re.dat,15,1000,120012,120.0,Healthy control,HC,1,29,male
+patient239,s0467_re,ptb-diagnostic-ecg-database-1.0.0/patient239/s0467_re.dat,15,1000,120012,120.0,Healthy control,HC,1,59,male
+patient240,s0468_re,ptb-diagnostic-ecg-database-1.0.0/patient240/s0468_re.dat,15,1000,120012,120.0,Healthy control,HC,1,28,male
+patient241,s0469_re,ptb-diagnostic-ecg-database-1.0.0/patient241/s0469_re.dat,15,1000,97000,97.0,Healthy control,HC,1,33,male
+patient241,s0470_re,ptb-diagnostic-ecg-database-1.0.0/patient241/s0470_re.dat,15,1000,120012,120.0,Healthy control,HC,1,33,male
+patient242,s0471_re,ptb-diagnostic-ecg-database-1.0.0/patient242/s0471_re.dat,15,1000,120012,120.0,Healthy control,HC,1,28,female
+patient243,s0472_re,ptb-diagnostic-ecg-database-1.0.0/patient243/s0472_re.dat,15,1000,120012,120.0,Healthy control,HC,1,52,female
+patient244,s0473_re,ptb-diagnostic-ecg-database-1.0.0/patient244/s0473_re.dat,15,1000,120012,120.0,Healthy control,HC,1,44,male
+patient245,s0474_re,ptb-diagnostic-ecg-database-1.0.0/patient245/s0474_re.dat,15,1000,120012,120.0,Healthy control,HC,1,30,male
+patient245,s0480_re,ptb-diagnostic-ecg-database-1.0.0/patient245/s0480_re.dat,15,1000,120012,120.0,Healthy control,HC,1,30,male
+patient246,s0478_re,ptb-diagnostic-ecg-database-1.0.0/patient246/s0478_re.dat,15,1000,120012,120.0,Healthy control,HC,1,54,male
+patient247,s0479_re,ptb-diagnostic-ecg-database-1.0.0/patient247/s0479_re.dat,15,1000,120012,120.0,Healthy control,HC,1,48,female
+patient248,s0481_re,ptb-diagnostic-ecg-database-1.0.0/patient248/s0481_re.dat,15,1000,120012,120.0,Healthy control,HC,1,64,male
+patient249,s0484_re,ptb-diagnostic-ecg-database-1.0.0/patient249/s0484_re.dat,15,1000,120012,120.0,Myocarditis,,1,46,male
+patient250,s0485_re,ptb-diagnostic-ecg-database-1.0.0/patient250/s0485_re.dat,15,1000,120012,120.0,Hypertrophy,,1,53,male
+patient251,s0486_re,ptb-diagnostic-ecg-database-1.0.0/patient251/s0486_re.dat,15,1000,120012,120.0,Healthy control,HC,1,40,male
+patient251,s0503_re,ptb-diagnostic-ecg-database-1.0.0/patient251/s0503_re.dat,15,1000,120012,120.0,Healthy control,HC,1,40,male
+patient251,s0506_re,ptb-diagnostic-ecg-database-1.0.0/patient251/s0506_re.dat,15,1000,120012,120.0,Healthy control,HC,1,40,male
+patient252,s0487_re,ptb-diagnostic-ecg-database-1.0.0/patient252/s0487_re.dat,15,1000,120012,120.0,Healthy control,HC,1,54,male
+patient253,s0488_re,ptb-diagnostic-ecg-database-1.0.0/patient253/s0488_re.dat,15,1000,120012,120.0,Cardiomyopathy,,1,62,male
+patient254,s0489_re,ptb-diagnostic-ecg-database-1.0.0/patient254/s0489_re.dat,15,1000,120012,120.0,Cardiomyopathy,,1,57,male
+patient255,s0491_re,ptb-diagnostic-ecg-database-1.0.0/patient255/s0491_re.dat,15,1000,120012,120.0,Healthy control,HC,1,69,male
+patient256,s0492_re,ptb-diagnostic-ecg-database-1.0.0/patient256/s0492_re.dat,15,1000,120012,120.0,Cardiomyopathy,,1,64,female
+patient257,s0493_re,ptb-diagnostic-ecg-database-1.0.0/patient257/s0493_re.dat,15,1000,120012,120.0,Cardiomyopathy,,1,68,male
+patient258,s0494_re,ptb-diagnostic-ecg-database-1.0.0/patient258/s0494_re.dat,15,1000,120012,120.0,Dysrhythmia,,1,42,male
+patient259,s0495_re,ptb-diagnostic-ecg-database-1.0.0/patient259/s0495_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,58,female
+patient260,s0496_re,ptb-diagnostic-ecg-database-1.0.0/patient260/s0496_re.dat,15,1000,120012,120.0,Healthy control,HC,1,,male
+patient261,s0497_re,ptb-diagnostic-ecg-database-1.0.0/patient261/s0497_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,51,male
+patient262,s0498_re,ptb-diagnostic-ecg-database-1.0.0/patient262/s0498_re.dat,15,1000,120012,120.0,Cardiomyopathy,,1,41,female
+patient263,s0499_re,ptb-diagnostic-ecg-database-1.0.0/patient263/s0499_re.dat,15,1000,120012,120.0,Healthy control,HC,1,37,male
+patient264,s0500_re,ptb-diagnostic-ecg-database-1.0.0/patient264/s0500_re.dat,15,1000,120012,120.0,Healthy control,HC,1,45,male
+patient265,s0501_re,ptb-diagnostic-ecg-database-1.0.0/patient265/s0501_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,57,male
+patient266,s0502_re,ptb-diagnostic-ecg-database-1.0.0/patient266/s0502_re.dat,15,1000,120012,120.0,Healthy control,HC,1,68,male
+patient267,s0504_re,ptb-diagnostic-ecg-database-1.0.0/patient267/s0504_re.dat,15,1000,120012,120.0,Healthy control,HC,1,67,female
+patient268,s0505_re,ptb-diagnostic-ecg-database-1.0.0/patient268/s0505_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,55,male
+patient269,s0508_re,ptb-diagnostic-ecg-database-1.0.0/patient269/s0508_re.dat,15,1000,120012,120.0,Myocarditis,,1,61,male
+patient270,s0507_re,ptb-diagnostic-ecg-database-1.0.0/patient270/s0507_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,60,male
+patient271,s0509_re,ptb-diagnostic-ecg-database-1.0.0/patient271/s0509_re.dat,15,1000,120012,120.0,Myocarditis,,1,41,male
+patient272,s0510_re,ptb-diagnostic-ecg-database-1.0.0/patient272/s0510_re.dat,15,1000,120012,120.0,Myocarditis,,1,61,male
+patient273,s0511_re,ptb-diagnostic-ecg-database-1.0.0/patient273/s0511_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,69,male
+patient274,s0512_re,ptb-diagnostic-ecg-database-1.0.0/patient274/s0512_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,57,male
+patient275,s0513_re,ptb-diagnostic-ecg-database-1.0.0/patient275/s0513_re.dat,15,1000,120012,120.0,n/a,,0,48,male
+patient276,s0526_re,ptb-diagnostic-ecg-database-1.0.0/patient276/s0526_re.dat,15,1000,120012,120.0,Healthy control,HC,1,,male
+patient277,s0527_re,ptb-diagnostic-ecg-database-1.0.0/patient277/s0527_re.dat,15,1000,120012,120.0,Healthy control,HC,1,,male
+patient278,s0528_re,ptb-diagnostic-ecg-database-1.0.0/patient278/s0528_re.dat,15,1000,120012,120.0,n/a,,0,62,male
+patient278,s0529_re,ptb-diagnostic-ecg-database-1.0.0/patient278/s0529_re.dat,15,1000,120012,120.0,n/a,,0,62,male
+patient278,s0530_re,ptb-diagnostic-ecg-database-1.0.0/patient278/s0530_re.dat,15,1000,120012,120.0,n/a,,0,62,male
+patient279,s0531_re,ptb-diagnostic-ecg-database-1.0.0/patient279/s0531_re.dat,15,1000,120012,120.0,Healthy control,HC,1,35,female
+patient279,s0532_re,ptb-diagnostic-ecg-database-1.0.0/patient279/s0532_re.dat,15,1000,120012,120.0,Healthy control,HC,1,35,female
+patient279,s0533_re,ptb-diagnostic-ecg-database-1.0.0/patient279/s0533_re.dat,15,1000,120012,120.0,Healthy control,HC,1,35,female
+patient279,s0534_re,ptb-diagnostic-ecg-database-1.0.0/patient279/s0534_re.dat,15,1000,120012,120.0,Healthy control,HC,1,35,female
+patient280,s0535_re,ptb-diagnostic-ecg-database-1.0.0/patient280/s0535_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,67,male
+patient281,s0537_re,ptb-diagnostic-ecg-database-1.0.0/patient281/s0537_re.dat,15,1000,120012,120.0,n/a,,0,68,male
+patient282,s0539_re,ptb-diagnostic-ecg-database-1.0.0/patient282/s0539_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,61,male
+patient283,s0542_re,ptb-diagnostic-ecg-database-1.0.0/patient283/s0542_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,82,male
+patient284,s0543_re,ptb-diagnostic-ecg-database-1.0.0/patient284/s0543_re.dat,15,1000,120012,120.0,Healthy control,HC,1,48,male
+patient284,s0551_re,ptb-diagnostic-ecg-database-1.0.0/patient284/s0551_re.dat,15,1000,120012,120.0,Healthy control,HC,1,48,male
+patient284,s0552_re,ptb-diagnostic-ecg-database-1.0.0/patient284/s0552_re.dat,15,1000,120012,120.0,Healthy control,HC,1,48,male
+patient285,s0544_re,ptb-diagnostic-ecg-database-1.0.0/patient285/s0544_re.dat,15,1000,120012,120.0,n/a,,0,,
+patient286,s0546_re,ptb-diagnostic-ecg-database-1.0.0/patient286/s0546_re.dat,15,1000,120012,120.0,Dysrhythmia,,1,56,male
+patient287,s0547_re,ptb-diagnostic-ecg-database-1.0.0/patient287/s0547_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,78,female
+patient287,s0548_re,ptb-diagnostic-ecg-database-1.0.0/patient287/s0548_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,78,female
+patient288,s0549_re,ptb-diagnostic-ecg-database-1.0.0/patient288/s0549_re.dat,15,1000,120012,120.0,Cardiomyopathy,,1,67,male
+patient289,s0550_re,ptb-diagnostic-ecg-database-1.0.0/patient289/s0550_re.dat,15,1000,120012,120.0,Cardiomyopathy,,1,69,female
+patient290,s0553_re,ptb-diagnostic-ecg-database-1.0.0/patient290/s0553_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,60,male
+patient291,s0554_re,ptb-diagnostic-ecg-database-1.0.0/patient291/s0554_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,69,male
+patient292,s0555_re,ptb-diagnostic-ecg-database-1.0.0/patient292/s0555_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,66,male
+patient292,s0556_re,ptb-diagnostic-ecg-database-1.0.0/patient292/s0556_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,66,male
+patient293,s0557_re,ptb-diagnostic-ecg-database-1.0.0/patient293/s0557_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,75,male
+patient293,s0558_re,ptb-diagnostic-ecg-database-1.0.0/patient293/s0558_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,75,male
+patient294,s0559_re,ptb-diagnostic-ecg-database-1.0.0/patient294/s0559_re.dat,15,1000,120012,120.0,Myocardial infarction,MI,1,61,female

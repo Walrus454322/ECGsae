@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "records": 549,
+    "subjects": 290,
+    "HC": 52,
+    "MI": 148,
+    "no_summary": 22
+  },
+  "excluded": [
+    "patient119",
+    "patient125",
+    "patient136",
+    "patient143",
+    "patient144",
+    "patient146",
+    "patient154",
+    "patient162",
+    "patient164",
+    "patient176",
+    "patient178",
+    "patient179",
+    "patient181",
+    "patient186",
+    "patient190",
+    "patient192",
+    "patient194",
+    "patient200",
+    "patient275",
+    "patient278",
+    "patient281",
+    "patient285"
+  ],
+  "windows_capped": 3135,
+  "windows_uncapped": 5724
+}

@@ -1,0 +1,6 @@
+.venv/
+data/activations/
+results/
+logs/
+__pycache__/
+*.pyc
