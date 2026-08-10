@@ -1,0 +1,101 @@
+# CLEF Interpretability — within-model SAE reproducibility
+
+Are SAE features a reproducible description of CLEF's representation, or an
+artifact of the seed?
+
+Model: CLEF-Medium (Net1D backbone, 30,654,000 trainable params).
+Data: PTB Diagnostic ECG Database 1.0.0, 549 records / 290 subjects.
+Concepts: healthy control (52 subjects) vs myocardial infarction (148).
+
+## Running it
+
+```bash
+.venv/bin/python scripts/stage1_labels.py                       # label manifest
+PYTORCH_ENABLE_MPS_FALLBACK=1 .venv/bin/python scripts/stage2_extract.py --pooled
+PYTORCH_ENABLE_MPS_FALLBACK=1 .venv/bin/python scripts/stage2_extract.py --stage 3
+PYTORCH_ENABLE_MPS_FALLBACK=1 .venv/bin/python scripts/stage2_extract.py --stage 4
+.venv/bin/python scripts/stage3_probes.py --repeats 10          # AUROC gate
+PYTORCH_ENABLE_MPS_FALLBACK=1 .venv/bin/python scripts/stage4_sae.py --stage 3 --seeds 0 1 2 3 4
+PYTORCH_ENABLE_MPS_FALLBACK=1 .venv/bin/python scripts/stage6_stability.py --stage 3
+.venv/bin/python scripts/stage7_figures.py
+```
+
+Inputs are read from `~/Downloads/` and never copied: the ptbdb zip is streamed
+record-by-record (the disk had 5.6 GB free against the spec's requested 15 GB,
+so the archive is never extracted).
+
+## Gates
+
+| Stage | Gate | Result |
+|---|---|---|
+| 0 | weights actually loaded | PASS — `strict=True`, 0 missing/unexpected, 30,654,000 params |
+| 1 | label counts match §1 | PASS — 148 MI / 52 HC / 22 no-summary, exactly |
+| 2 | CPU re-extraction bitwise identical | PASS |
+| 3 | stage-6 AUROC > 0.90 | PASS at 0.9248 **after switching to lead v5** (see below) |
+| 4 | dead < 5%, EV > 0.85 | PASS — k=32: EV 0.9861, dead 0.12% |
+
+## Deviations from the spec, and why
+
+**1. Lead v5 instead of lead `i` (§0).** On lead `i` the stage-3 gate failed at
+0.8885. Two diagnostics established why, rather than assuming:
+
+- `scripts/diag_preprocess.py` swept the §0 filter chain over 8 variants. §0's
+  chain is the best of them. A 0.05 Hz highpass — the *diagnostic* ECG standard,
+  which I expected to improve ST-segment fidelity — collapses to chance (0.4917),
+  because baseline wander then survives and per-window z-scoring divides by a
+  drift-dominated standard deviation. **Preprocessing is not the cause.**
+- `scripts/diag_gate.py` decomposed the remaining gap. Random window splits
+  (patient leakage, the bug §2 forbids) inflate AUROC by +0.042 *and* collapse
+  fold sd from 0.052 to 0.004 — the variance collapse is the real fingerprint.
+  Lead v5 beats lead `i` by +0.033. Together, v5 + leaky split reaches 0.9598,
+  reconstructing §4's stated 0.97–0.99 expectation.
+
+Changed by explicit decision after presenting both options.
+
+**2. §0's preprocessing chain is unverified.** §0 says to confirm CLEF's own
+dataloader first. That is impossible here: the HF repo is gated (401) and the
+checkpoint carries no `hyper_parameters`. The chain is used as an assumption,
+and the variant sweep above is the substitute evidence.
+
+**3. §6.2 correlation is computed at token level.** §6.2 says "over held-out
+windows" (n=618), but §2 claims the label-free metrics are well-powered at ~10⁶
+activation vectors. Token level (97k held-out vectors) is what delivers that
+power; the window-level number is reported alongside.
+
+**4. The 22 no-summary subjects are included in unsupervised SAE training.** §1
+says exclude them; §3 says include all subjects for SAE training. They are used
+for SAE tokens only and never mapped to a class or used in any labelled
+analysis.
+
+**5. Extraction runs on MPS, not CPU.** CPU is 145× slower (39 min vs 16 s per
+pass). The §7 determinism gate is run as a separate CPU check on a subset. MPS
+is bitwise reproducible at fixed batch shape; MPS vs CPU differ by 2.6e-7
+relative, below the fp16 store precision.
+
+## Findings so far
+
+**The headline AUROC is substantially age, not cardiology.** HC subjects average
+40.2 years against MI's 59.4. Age-matching (54 subjects, HC 53.8y vs MI 54.1y)
+removes ~0.11 AUROC *at every layer*. As §4 predicted, this number validates the
+pipeline and is not a finding.
+
+**Depth does not help, and its apparent harm was an age artifact.** Unmatched,
+CLEF's first conv stage (0.9561) beats its last (0.9242). Age-matched, the sweep
+flattens to 0.80–0.83 and the inversion disappears — stage 0 was simply the layer
+most contaminated by age. Caveat: n=54 matched, fold sd ≈ 0.11.
+
+**MI signal is not in the dominant variance directions.** PCA top-1 scores 0.44,
+*below chance*; 32 PCs are needed to reach 0.87.
+
+## Layout
+
+```
+src/clef_model.py    strict CLEF-Medium loader + stage hooks
+src/preprocess.py    zip-streamed lead extraction and filtering
+src/splits.py        the one patient-level split everything reuses
+src/sae.py           TopK SAE, AuxK loss, geometric-median init
+src/stability.py     §6 metrics (MMCS, Hungarian, streaming Pearson, angles)
+src/evaluation.py    window -> record -> patient aggregation
+scripts/stage*.py    one script per stage; diag_*.py are the gate diagnostics
+vendor/net1d.py      Net1D (Shenda Hong, 2020), vendored
+```

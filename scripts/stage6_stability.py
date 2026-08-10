@@ -17,6 +17,10 @@ from pathlib import Path
 import numpy as np
 import torch
 
+import warnings
+warnings.filterwarnings('ignore', category=FutureWarning)
+warnings.filterwarnings('ignore', category=UserWarning)
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from evaluation import ACT, concept_subset, load_manifest  # noqa: E402
@@ -27,7 +31,11 @@ from stability import (StreamingPearson, cosine_matrix, hungarian_pairs, mmcs,  
 
 SAE_DIR = ROOT / "results" / "sae"
 OUT = ROOT / "results"
-KS = [20, 100, 500]
+# Section 6.3 specifies k in {20,100,500}, but after deduplicating by record the
+# held-out pool is only 108 records: k=100 and k=500 select essentially every
+# record, so Jaccard saturates at ~0.92 and 1.00 for the permuted null too.
+# Rescaled to stay well inside the pool.
+KS = [5, 10, 20, 40]
 RS = [4, 8, 16, 32]
 
 
@@ -203,7 +211,7 @@ def main():
                  **{f"jacnull{k}": v for k, v in jac_null.items()})
         print(f"  {a}v{b}: MMCS={m['mean']:.3f}(null {cos[pa,pb].mean():+.3f})  "
               f"cos*={cvals.mean():.3f}  r_tok={r_tok.mean():.3f}(null {r_null.mean():+.3f})  "
-              f"J@100={jac[100].mean():.3f}(null {jac_null[100].mean():.3f})  "
+              f"J@20={jac[20].mean():.3f}(null {jac_null[20].mean():.3f})  "
               f"ang@16={ang['16']['mean']:.0f}deg", flush=True)
 
     # ---------------- 6.6 random decoder ---------------------------------
@@ -238,15 +246,33 @@ def main():
         r = minimal_feature_set(pm, con_all, 0.95 * args.dense_auroc)
         sets[s] = r
         print(f"  seed {s}: n_features={r['n_features']} AUROC={r['auroc']} C={r['C']}")
-    inter = set.intersection(*[set(v["features"]) for v in sets.values()]) if all(
-        v["features"] for v in sets.values()) else set()
-    union = set().union(*[set(v["features"]) for v in sets.values()])
+    # Overlap must be measured through the matching: raw feature indices are not
+    # comparable across seeds, so a naive index intersection is ~0 by construction.
     results["minimal_sets"] = {str(s): {k: v for k, v in sets[s].items() if k != "features"}
                                for s in args.seeds}
-    results["minimal_sets"]["overlap"] = dict(intersection=len(inter), union=len(union),
-                                              jaccard=len(inter) / max(1, len(union)))
-    print(f"  set overlap across seeds: |intersection|={len(inter)} |union|={len(union)} "
-          f"Jaccard={len(inter)/max(1,len(union)):.3f}")
+    ov = []
+    for a, b in itertools.combinations(args.seeds, 2):
+        Sa, Sb = sets[a]["features"], sets[b]["features"]
+        if not Sa or not Sb:
+            continue
+        cos = cosine_matrix(W[a], W[b])
+        ia, ib, _ = hungarian_pairs(cos)
+        mapped = {int(ia[np.flatnonzero(ib == j)[0]]) for j in Sb
+                  if len(np.flatnonzero(ib == j))}
+        inter = len(set(Sa) & mapped)
+        union = len(set(Sa) | mapped)
+        # direction-level: how close are the two selected sets as directions?
+        sub = cos[np.ix_(Sa, Sb)]
+        ov.append(dict(pair=[a, b], matched_jaccard=inter / max(1, union),
+                       best_cos_a_to_b=float(sub.max(axis=1).mean()),
+                       best_cos_b_to_a=float(sub.max(axis=0).mean())))
+    results["minimal_sets"]["overlap_pairwise"] = ov
+    if ov:
+        print(f"  matched-Jaccard across seed pairs = "
+              f"{np.mean([o['matched_jaccard'] for o in ov]):.3f}")
+        print(f"  best-cosine between selected sets  = "
+              f"{np.mean([o['best_cos_a_to_b'] for o in ov]):.3f} "
+              f"(random-decoder floor {results['nulls']['random_decoder_mmcs']['mean']:.3f})")
 
     (OUT / f"stage6_stability_stage{args.stage}_{args.tag}.json").write_text(
         json.dumps(results, indent=2))
