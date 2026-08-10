@@ -118,12 +118,37 @@ a 2–4 feature set matching the dense 1024-unit stage-6 probe (~0.92 AUROC), bu
 the sets are unrelated across seeds — matched Jaccard 0.071, and as directions no
 closer to each other than random. Exploratory at n=200; treat as a hypothesis.
 
-### Caveats on the above
+### Important caveat: the numbers above are undertrained
 
-The 12-epoch SAEs are only **1,164 optimizer steps**; EV (0.986) and dead
-fraction (0.1%) both clear §5's gates, but EV saturates well before feature
-identity converges. A 120-epoch replication is the check on whether this is a
-finding or an undertraining artifact — see `results/sae/*_long.*`.
+**§5's gates do not certify convergence.** At 12 epochs (1,164 steps) EV is
+0.9861 and dead fraction 0.12% — both gates comfortably passed. But EV had
+already saturated while feature *identity* had not:
+
+| budget | steps | EV | MMCS | matched cos | frac cos > 0.9 |
+|---|---|---|---|---|---|
+| 12 epochs | 1,164 | 0.9861 | 0.267 | 0.227 | 0.0019 |
+| 120 epochs | 11,640 | 0.9969 | **0.368** | **0.326** | 0.0019 |
+
+Ten times the steps moves MMCS by +0.101, doubling the margin over the
+random-decoder floor (0.167). So **no single training budget gives "the"
+stability value — each is a lower bound**, and the table in the previous section
+should be read as the 12-epoch point, not as a converged result.
+
+What does *not* change is the qualitative conclusion: 0.368 remains far from the
+PCA reference (2–6° subspace angles) and the probe-direction reference (cosine
+0.849), and `frac cos > 0.9` does not move at all — the strongly reproducible
+core does not grow with training, the typical feature merely aligns better.
+
+`scripts/convergence.py` traces the full curve (12 / 40 / 120 / 360 epochs).
+
+### Two confounds still open
+
+1. **Training budget** (above) — not yet run to convergence.
+2. **Data budget** — at 4× expansion each feature gets only 247 activation
+   vectors. §3's own table calls ~324 acceptable and 16 "guaranteed unstable",
+   so we sit just under its threshold, and that threshold is a heuristic. Until
+   the expansion sweep is run, "SAE features are seed-unstable" cannot be
+   separated from "this dataset is too small to fit 1,600 features".
 
 ## Layout
 
