@@ -90,6 +90,20 @@ def main():
         line(f"r={rr}  SAE", "{:.1f}", f"a{rr}", f"a{rr}n")
         line(f"r={rr}  PCA bootstrap ref", "{:.1f}", f"a{rr}p")
     print()
+    # 6.6 within-model reference: how reproducible is a *linear probe direction*
+    # across CV resamples of the same model? This is the fairest anchor for
+    # "how stable should we expect a direction in this representation to be".
+    pw = RES / "probe_w_stage6.npy"
+    if pw.exists():
+        w = np.load(pw)
+        wn = w / np.linalg.norm(w, axis=1, keepdims=True)
+        c = wn @ wn.T
+        iu = np.triu_indices(len(wn), 1)
+        print("--- 6.6 within-model reference: probe direction across CV folds ---")
+        print(f"{'probe pairwise cosine':<34}{c[iu].mean():>{w.shape[0] and 22}.3f}"
+              f"   (vs SAE matched-pair cosine {rows[0]['cos_star']:.3f}, "
+              f"MMCS {rows[0]['mmcs']:.3f})")
+        print()
     print("--- 6.5 minimal feature set (EXPLORATORY, n=200) ---")
     print(f"{'set sizes':<34}" + "".join(f"{str(r['min_n']):>{w}}" for r in rows))
     line("matched Jaccard across seeds", "{:.3f}", "min_jac")

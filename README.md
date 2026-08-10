@@ -87,6 +87,44 @@ most contaminated by age. Caveat: n=54 matched, fold sd ≈ 0.11.
 **MI signal is not in the dominant variance directions.** PCA top-1 scores 0.44,
 *below chance*; 32 PCs are needed to reach 0.87.
 
+### Stage 6 — the actual question
+
+**SAE features do not reproduce across seeds; PCA on the same activations does.**
+Ten seed-pairs, held-out patients, stage 3 (stage 4 replicates it):
+
+| metric | SAE | null | reference |
+|---|---|---|---|
+| MMCS (6.1) | 0.267 | 0.000 permuted | **0.167 random decoder** |
+| matched-pair Pearson r (6.2) | 0.098 | 0.001 permuted | only 10.2% of pairs r > 0.5 |
+| principal angles (6.4) | 72–85° | 73–84° permuted | **PCA bootstrap 2–6°** |
+
+MMCS clears the permuted null but sits barely above the *random-decoder* floor,
+which is why §6.1 was right that MMCS is meaningless without §6.6. The principal
+angles are statistically indistinguishable from the permuted null while PCA
+subspaces on the identical activations reproduce to within a few degrees.
+
+**The instability is initialization-driven.** §5's ablation resolves cleanly:
+fixing the data order changes nothing (MMCS 0.267 vs 0.267, r 0.097 vs 0.098,
+angles 76–78° in both). The seed's effect runs through init, not data order.
+
+**§8's predicted high-cosine/low-correlation mass does not exist.**
+Pearson(cosine, r) = 0.834. Above cosine 0.7, 99% of matched pairs also have
+r > 0.5; above 0.9, 100% do. Direction and function agree — so MMCS is not the
+*misleading* metric §6.1 feared, it is merely a high-floored one. The real
+structure is bimodal: a **5.2% reproducible core** and an **84.2% unstable bulk**.
+
+**The concept-conditioned result swings hard, as §10 predicted.** Each seed finds
+a 2–4 feature set matching the dense 1024-unit stage-6 probe (~0.92 AUROC), but
+the sets are unrelated across seeds — matched Jaccard 0.071, and as directions no
+closer to each other than random. Exploratory at n=200; treat as a hypothesis.
+
+### Caveats on the above
+
+The 12-epoch SAEs are only **1,164 optimizer steps**; EV (0.986) and dead
+fraction (0.1%) both clear §5's gates, but EV saturates well before feature
+identity converges. A 120-epoch replication is the check on whether this is a
+finding or an undertraining artifact — see `results/sae/*_long.*`.
+
 ## Layout
 
 ```
