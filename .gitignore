@@ -1,6 +1,12 @@
 .venv/
-data/activations/
-results/
 logs/
 __pycache__/
 *.pyc
+
+# Large derived artifacts: regenerate with scripts/stage2_extract.py
+data/activations/
+# SAE weights (~5 MB each) and raw per-feature arrays
+results/sae/*.pt
+results/*.npy
+results/*.npz
+results/lead_i_reference/

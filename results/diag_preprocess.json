@@ -1,0 +1,82 @@
+{
+  "A_spec": {
+    "cfg": {
+      "notch": "True",
+      "band": "(0.67, 40)",
+      "median": "True",
+      "norm": "window"
+    },
+    "auroc": 0.8914251821318934,
+    "sd": 0.049789596726152796
+  },
+  "B_no_median": {
+    "cfg": {
+      "notch": "True",
+      "band": "(0.67, 40)",
+      "median": "False",
+      "norm": "window"
+    },
+    "auroc": 0.888144217391529,
+    "sd": 0.05595201499103174
+  },
+  "C_hp005": {
+    "cfg": {
+      "notch": "True",
+      "band": "(0.05, 40)",
+      "median": "False",
+      "norm": "window"
+    },
+    "auroc": 0.49172897504451096,
+    "sd": 0.08800515268646414
+  },
+  "D_hp005_lp100": {
+    "cfg": {
+      "notch": "True",
+      "band": "(0.05, 100)",
+      "median": "False",
+      "norm": "window"
+    },
+    "auroc": 0.5879828801638219,
+    "sd": 0.08361919190150177
+  },
+  "E_hp005_raw_mv": {
+    "cfg": {
+      "notch": "True",
+      "band": "(0.05, 100)",
+      "median": "False",
+      "norm": "None"
+    },
+    "auroc": 0.6037361385095905,
+    "sd": 0.1148506960950637
+  },
+  "F_hp005_recnorm": {
+    "cfg": {
+      "notch": "True",
+      "band": "(0.05, 100)",
+      "median": "False",
+      "norm": "record"
+    },
+    "auroc": 0.6264260736859921,
+    "sd": 0.12962897991530511
+  },
+  "G_notch_only": {
+    "cfg": {
+      "notch": "True",
+      "band": "None",
+      "median": "False",
+      "norm": "window"
+    },
+    "auroc": 0.8809117496985497,
+    "sd": 0.059331577211923496
+  },
+  "H_hp05_lp150": {
+    "cfg": {
+      "notch": "True",
+      "band": "(0.5, 150)",
+      "median": "False",
+      "norm": "window"
+    },
+    "auroc": 0.8846933722699387,
+    "sd": 0.05790009191208275
+  }
+}
