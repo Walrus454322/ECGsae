@@ -150,23 +150,35 @@ def fig6_angles(stage=3):
 
 
 def fig7_init_only(stage=3):
-    fig, ax = plt.subplots(figsize=(5.4, 3.4))
-    labels, data = [], []
-    for tag, lab in [("main", "init + data order"), ("fixedorder", "init only")]:
+    """ECDF overlay: the distribution is bimodal (a large mass at r~0 plus a
+    small reproducible tail), which a violin renders as an uninformative spike.
+    The finding is that the two curves coincide."""
+    fig, ax = plt.subplots(figsize=(5.4, 3.6))
+    styles = [("main", "init + data order", C_SAE, "-"),
+              ("fixedorder", "init only", C_NULL, "--")]
+    stats = []
+    for tag, lab, col, ls in styles:
         try:
             d = [np.load(RES / f"stab_stage{stage}_{a}v{b}_{tag}.npz") for a, b in PAIRS]
         except FileNotFoundError:
             continue
-        labels.append(lab)
-        data.append(np.concatenate([x["r_token"] for x in d]))
-    bp = ax.violinplot(data, showmeans=True)
-    for b in bp["bodies"]:
-        b.set_facecolor(C_SAE)
-        b.set_alpha(.6)
-    ax.set_xticks(range(1, len(labels) + 1))
-    ax.set_xticklabels(labels, fontsize=8)
-    _style(ax, f"7. Seed variation decomposition (stage {stage})", "",
-           "matched-pair activation r")
+        v = np.sort(np.concatenate([x["r_token"] for x in d]))
+        ax.plot(v, np.arange(1, len(v) + 1) / len(v), color=col, ls=ls, lw=1.6, label=lab)
+        stats.append(f"{lab}: mean r={v.mean():.3f}, frac r>0.5={np.mean(v>0.5):.3f}")
+    # permuted null for scale
+    try:
+        d = [np.load(RES / f"stab_stage{stage}_{a}v{b}_main.npz") for a, b in PAIRS]
+        v = np.sort(np.concatenate([x["r_null"] for x in d]))
+        ax.plot(v, np.arange(1, len(v) + 1) / len(v), color=C_REF, ls=":", lw=1.4,
+                label="permuted null")
+    except (FileNotFoundError, KeyError):
+        pass
+    ax.set_xlim(-0.15, 1.02)
+    ax.text(.03, .97, "\n".join(stats), transform=ax.transAxes, va="top", fontsize=7.5,
+            bbox=dict(fc="white", ec="0.7", alpha=.92))
+    _style(ax, f"7. Seed variation: init only vs init + data order (stage {stage})",
+           "matched-pair activation r", "cumulative fraction of features")
+    ax.legend(fontsize=8, frameon=False, loc="lower right")
     fig.tight_layout()
     fig.savefig(FIG / "fig7_init_only.png", dpi=170)
 
