@@ -94,16 +94,31 @@ most contaminated by age. Caveat: n=54 matched, fold sd ≈ 0.11.
 Seed agreement is a steep function of training budget, and reconstruction
 quality hides it completely:
 
-| budget | steps | EV | MMCS | matched cos |
-|---|---|---|---|---|
-| 12 epochs | 1,164 | 0.9861 | 0.267 | 0.227 |
-| 40 epochs | 3,880 | 0.9944 | 0.292 | 0.253 |
-| 120 epochs | 11,640 | 0.9969 | 0.368 | 0.326 |
-| 360 epochs | 34,920 | 0.9981 | **0.565** | **0.530** |
+| budget | steps | EV | MMCS | matched cos | activation r | frac r > 0.5 |
+|---|---|---|---|---|---|---|
+| 12 epochs | 1,164 | 0.9861 | 0.267 | 0.226 | 0.097 | 0.102 |
+| 40 epochs | 3,880 | 0.9944 | 0.293 | 0.253 | 0.127 | 0.139 |
+| 120 epochs | 11,640 | 0.9969 | 0.365 | 0.324 | 0.237 | 0.262 |
+| 360 epochs | 34,920 | 0.9981 | **0.564** | **0.530** | **0.463** | **0.498** |
 
-Across 30× more steps EV moves **0.012** while MMCS moves **0.298**. The gain per
-decade of steps is still *accelerating* (0.048 → 0.159 → 0.413), so even 34,920
-steps is not converged.
+Across 30× more steps EV moves **0.012** while MMCS moves **0.297** and activation
+correlation moves **0.366**. Per decade of steps the two quantities move in
+*opposite* directions:
+
+| interval | ΔEV / decade | ΔMMCS / decade | Δr / decade |
+|---|---|---|---|
+| 12 → 40 ep | +0.0159 | +0.051 | +0.056 |
+| 40 → 120 ep | +0.0052 | +0.150 | +0.232 |
+| 120 → 360 ep | **+0.0025** | **+0.417** | **+0.472** |
+
+EV's improvement rate falls 6× while MMCS's rises 8×. Reconstruction quality is
+not a weak proxy for convergence here — over this range it is **anti-correlated**
+with it. The moment EV looks most converged is the moment feature identity is
+moving fastest, so `EV > 0.85` is not a conservative gate but a misleading one.
+
+At 360 epochs half the dictionary has a functionally corresponding partner in
+another seed (frac r > 0.5 rises 0.102 → 0.498), and the curve is still
+accelerating — 34,920 steps is not converged either.
 
 §5 gates an SAE on `EV > 0.85` and `dead < 5%`, and both pass at 12 epochs —
 where MMCS is 0.267, barely above the 0.167 random-decoder floor. Taking those
@@ -112,10 +127,28 @@ seed." That conclusion is an artifact of the training budget. **Reconstruction
 error saturates long before feature identity does, so it cannot be used as a
 convergence criterion in a stability study.**
 
-What survives: at 0.565, SAE features are still less reproducible than the
-within-model references — the probe direction across CV folds (cosine 0.849) and
-PCA subspaces across bootstraps (2–6°). SAEs are the least reproducible of the
-three, but not catastrophically so.
+### With training, the dictionary converges but the concept-conditioned parts do not
+
+Full §6 suite at both budgets (held-out patients, stage 3):
+
+| metric | 12 epochs | 360 epochs | reference |
+|---|---|---|---|
+| MMCS (6.1) | 0.267 | **0.564** | random-decoder floor 0.167 |
+| activation r (6.2) | 0.098 | **0.463** | permuted null ~0.001 |
+| frac r > 0.5 | 0.102 | **0.498** | — |
+| top-k Jaccard @20 (6.3) | 0.308 (null 0.221) | **0.405** (null 0.143) | margin 3× larger |
+| principal angle @r=16 (6.4) | 77° | 69° | **PCA bootstrap 2.4°** |
+| minimal-set Jaccard (6.5) | 0.071 | 0.123 | — |
+
+The label-free metrics improve sharply; the two label-dependent ones barely move.
+The Jaccard margin over its null triples partly because the null itself *falls*
+(0.221 → 0.143) as features become more selective.
+
+So the honest summary is split: **what the dictionary represents converges with
+training, but which features a probe selects for a concept stays seed-dependent.**
+Principal angles remain 69° against PCA's 2.4°, and the minimal feature sets
+still share almost nothing across seeds — which is where §6.5 warned that n=200
+patients would be fold-sensitive.
 
 ### Stage 6 — the actual question (AT 12 EPOCHS — UNDERTRAINED, see above)
 
