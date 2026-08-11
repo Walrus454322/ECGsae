@@ -87,7 +87,37 @@ most contaminated by age. Caveat: n=54 matched, fold sd ≈ 0.11.
 **MI signal is not in the dominant variance directions.** PCA top-1 scores 0.44,
 *below chance*; 32 PCs are needed to reach 0.87.
 
-### Stage 6 — the actual question
+### The main result: EV and dead-fraction cannot certify convergence
+
+**Read this before the Stage 6 table below, which is undertrained.**
+
+Seed agreement is a steep function of training budget, and reconstruction
+quality hides it completely:
+
+| budget | steps | EV | MMCS | matched cos |
+|---|---|---|---|---|
+| 12 epochs | 1,164 | 0.9861 | 0.267 | 0.227 |
+| 40 epochs | 3,880 | 0.9944 | 0.292 | 0.253 |
+| 120 epochs | 11,640 | 0.9969 | 0.368 | 0.326 |
+| 360 epochs | 34,920 | 0.9981 | **0.565** | **0.530** |
+
+Across 30× more steps EV moves **0.012** while MMCS moves **0.298**. The gain per
+decade of steps is still *accelerating* (0.048 → 0.159 → 0.413), so even 34,920
+steps is not converged.
+
+§5 gates an SAE on `EV > 0.85` and `dead < 5%`, and both pass at 12 epochs —
+where MMCS is 0.267, barely above the 0.167 random-decoder floor. Taking those
+gates at face value yields the conclusion "SAE features are an artifact of the
+seed." That conclusion is an artifact of the training budget. **Reconstruction
+error saturates long before feature identity does, so it cannot be used as a
+convergence criterion in a stability study.**
+
+What survives: at 0.565, SAE features are still less reproducible than the
+within-model references — the probe direction across CV folds (cosine 0.849) and
+PCA subspaces across bootstraps (2–6°). SAEs are the least reproducible of the
+three, but not catastrophically so.
+
+### Stage 6 — the actual question (AT 12 EPOCHS — UNDERTRAINED, see above)
 
 **SAE features do not reproduce across seeds; PCA on the same activations does.**
 Ten seed-pairs, held-out patients, stage 3 (stage 4 replicates it):
