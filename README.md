@@ -210,14 +210,29 @@ from the PCA reference (2–6° subspace angles) and the probe-direction referen
 
 `scripts/convergence.py` traces the full curve (12 / 40 / 120 / 360 epochs).
 
-### Two confounds still open
+### The data budget matters, but training dominates it ~3:1
 
-1. **Training budget** (above) — not yet run to convergence.
-2. **Data budget** — at 4× expansion each feature gets only 247 activation
-   vectors. §3's own table calls ~324 acceptable and 16 "guaranteed unstable",
-   so we sit just under its threshold, and that threshold is a heuristic. Until
-   the expansion sweep is run, "SAE features are seed-unstable" cannot be
-   separated from "this dataset is too small to fit 1,600 features".
+Dictionary size varied at a matched 120-epoch budget, stage 3, 3 seeds:
+
+| expansion | features | vectors/feature | MMCS | its floor | MMCS − floor | activation r |
+|---|---|---|---|---|---|---|
+| 4× | 1600 | 247 | 0.365 | 0.167 | 0.198 | 0.237 |
+| 2× | 800 | 494 | 0.374 | 0.158 | 0.216 | 0.287 |
+| 1× | 400 | 988 | 0.390 | 0.148 | 0.242 | 0.352 |
+
+Quadrupling vectors-per-feature raises activation correlation by **+0.115**.
+Training 30× longer at the *original* 247 vectors/feature raises it by **+0.366**.
+Data budget is a real but secondary contributor; it neither explains the effect
+away nor rescues the original "seed artifact" conclusion.
+
+The MMCS floor falls with dictionary size (0.167 → 0.158 → 0.148) because MMCS
+maximises over fewer candidates, so **raw MMCS is not comparable across
+expansions** — each is compared against its own recomputed floor.
+
+Caveats: 1× expansion is not an overcomplete dictionary (400 features at D=400
+is a square transform), so it is a different object rather than a smaller SAE.
+And §6.5's minimal-set overlap went 0.071 → 0.000 → 0.278 across the three —
+non-monotonic and simply noisy at n=200, as §6.5 predicted.
 
 ## Layout
 
