@@ -95,12 +95,12 @@ def main():
     # "how stable should we expect a direction in this representation to be".
     pw = RES / "probe_w_stage6.npy"
     if pw.exists():
-        w = np.load(pw)
-        wn = w / np.linalg.norm(w, axis=1, keepdims=True)
+        pwv = np.load(pw)
+        wn = pwv / np.linalg.norm(pwv, axis=1, keepdims=True)
         c = wn @ wn.T
         iu = np.triu_indices(len(wn), 1)
         print("--- 6.6 within-model reference: probe direction across CV folds ---")
-        print(f"{'probe pairwise cosine':<34}{c[iu].mean():>{w.shape[0] and 22}.3f}"
+        print(f"{'probe pairwise cosine':<34}{c[iu].mean():>{w}.3f}"
               f"   (vs SAE matched-pair cosine {rows[0]['cos_star']:.3f}, "
               f"MMCS {rows[0]['mmcs']:.3f})")
         print()

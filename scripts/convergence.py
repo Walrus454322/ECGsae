@@ -90,7 +90,7 @@ def main():
     (RES / "convergence.json").write_text(json.dumps(dict(rows=rows, floor=floor), indent=2))
 
     st = [r["steps"] for r in rows]
-    fig, ax = plt.subplots(figsize=(6, 3.8))
+    fig, ax = plt.subplots(figsize=(6, 4.4))
     ax.plot(st, [r["mmcs"] for r in rows], marker="o", color="#2b6cb0", label="MMCS")
     ax.plot(st, [r["cos"] for r in rows], marker="s", color="#2f855a",
             label="matched-pair cosine")
@@ -107,7 +107,10 @@ def main():
     ax.spines[["top", "right"]].set_visible(False)
     ax.tick_params(labelsize=8)
     ax.set_ylim(0, 0.95)
-    ax.legend(fontsize=7.5, frameon=False, loc="lower right", ncol=2)
+    # Legend sits below the axes: every in-axes corner collides with either the
+    # rising curves or one of the two reference lines.
+    ax.legend(fontsize=7.5, frameon=False, ncol=2,
+              loc="upper center", bbox_to_anchor=(0.5, -0.16))
     fig.tight_layout()
     fig.savefig(RES / "figures" / "fig8_convergence.png", dpi=170)
     print("wrote results/figures/fig8_convergence.png")
