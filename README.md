@@ -41,6 +41,45 @@ bound, not a converged value.**
 
 ![seed agreement vs training budget](results/figures/fig8_convergence.png)
 
+## Agreement, measured four ways against chance
+
+"Do two dictionaries agree" isn't one question. Each measure carries its own null,
+computed on 58 held-out patients the SAEs never saw.
+
+| Measure | Undertrained | Fully trained | Chance | What it means |
+|---|---|---|---|---|
+| Decoder cosine (MMCS) | 0.267 | **0.564** | 0.167 | Near-random → clearly real. |
+| Activation correlation | 0.098 | **0.463** | 0.001 | Matched features now fire on the same beats. |
+| Share strongly agreeing | 10% | **50%** | — | Half the dictionary reproduces. |
+| Top-example overlap | 0.308 | 0.405 | 0.143 | Margin over chance roughly tripled. |
+| Principal angles | 77° | 69° | 78° | Barely moved — see below. |
+
+Decoder cosine has a high floor by construction: with 1,600 candidate features a
+best match scores 0.167 even between random dictionaries. 0.167, not 0, is the
+real zero.
+
+![MMCS distributions](results/figures/fig3_mmcs.png)
+
+## The four lenses
+
+Neurons, PCA, a linear probe and SAE features, all run on the same patients with
+the same patient-level cross-validation, for MI vs healthy.
+
+| Lens | AUROC | Size | What it tells you |
+|---|---|---|---|
+| Best single neuron | 0.862 | 1 of 1,024 | Only 5 of 1,024 neurons beat 0.80. The concept isn't in any one neuron. |
+| Top PCA direction | 0.442 | 1 | Below chance. The largest axis of variation carries none of this concept. |
+| PCA, 32 directions | 0.872 | 32 | Needs 72% of all variance and still falls short. |
+| Linear probe | **0.925** | 1,024 | A direction spread across many neurons. |
+| SAE features | ~0.92 | 2–4 | Matches the full probe from a handful of features. |
+
+The concept does not live where the variance is, so unsupervised PCA looks in the
+wrong place — and the SAE finds a far more compact concept-aligned basis, with 3
+features beating 32 principal components. Two caveats: feature *selection* saw all
+patients (only the accuracy was cross-validated), so ~0.92 is optimistic and isn't
+a fair race against label-free PCA. And those 2–4 features are different features
+in every seed.
+
 ## Other findings
 
 **The instability is initialization-driven.** A seed changes both where training
@@ -57,6 +96,8 @@ it with. PCA subspaces on the identical activations reproduce at **2.4°**, so
 stable low-dimensional structure is plainly present. Any future version needs a
 subspace defined without label-driven selection.
 
+![principal angles, SAE vs PCA](results/figures/fig6_angles.png)
+
 **Most of the headline accuracy is age, not cardiology.** Healthy subjects average
 40.2 years against MI's 59.4; sex is balanced. Age-matching (54 subjects, 53.8y vs
 54.1y) removes ~0.11 AUROC *at every layer*. The 0.925 probe AUROC validates the
@@ -67,11 +108,7 @@ the first conv stage (0.956) beats the last (0.924). Age-matched, the sweep
 flattens to 0.80–0.83 and the inversion disappears — stage 0 was simply the layer
 most contaminated by age. Caveat: n=54 matched, fold sd ≈ 0.11.
 
-**MI signal is not in the dominant variance directions.** PCA top-1 scores 0.442,
-*below chance*. 32 components are needed to reach 0.872, still short of the 0.925
-full probe. An SAE matches the probe from 2–4 features — a far more compact,
-concept-aligned basis than PCA finds. Caveat: feature *selection* saw all patients,
-so that ~0.92 is optimistic and is not a fair race against label-free PCA.
+![probe AUROC by depth, with age-matched line](results/figures/fig1_depth.png)
 
 **The published 0.97–0.99 figures require patient leakage.** Splitting on windows
 instead of patients inflates AUROC by +0.042 *and* collapses fold sd from 0.052 to
@@ -129,22 +166,6 @@ original specification with its reasoning, and the claims that turned out wrong.
   ordering within it is not resolvable.
 - TopK only. ReLU/L1 SAEs are known to be more seed-stable, which is not controlled
   for here.
-
-## Related work
-
-Concurrent work covers much of this ground at larger scale, found after these
-experiments were run:
-
-- Paulo & Belrose, [Sparse Autoencoders Trained on the Same Data Learn Different
-  Features](https://arxiv.org/abs/2501.16615) — the original result, and the finding
-  that TopK is more seed-dependent than L1.
-- [Unstable Features, Reproducible Subspaces](https://arxiv.org/abs/2606.12138) —
-  individual features unstable but concentrated in reproducible low-rank subspaces,
-  plus an instability-vs-training-budget curve.
-- [ECG-InterpBench](https://arxiv.org/abs/2607.27404) — six ECG foundation models,
-  five depths, three seeds, with matched decoder cosine and subspace overlap.
-- Gao et al., [Scaling and evaluating sparse autoencoders](https://cdn.openai.com/papers/sparse-autoencoders.pdf)
-  — notes that training to optimal MSE while disregarding convergence is unprincipled.
 
 ## Data and attribution
 
